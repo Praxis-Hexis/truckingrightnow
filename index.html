@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#CC1F16">
+  <meta name="description" content="A trucker-run gear guide for drivers: hi-vis, workwear, cold-weather gear, 12V cab comforts, sunglasses and flatbed securement, plus a free fuel cost calculator.">
+  <title>Trucking Right Now — Gear guide and free tools for truck drivers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,700;0,800;0,900;1,900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="strip"><a href="index.html#about">Built for Drivers on the Road <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></a></div>
+  <header class="hdr">
+    <div class="wrap hdr-row">
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer" id="menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="brand" href="index.html" aria-label="Trucking Right Now home"><span class="wm">Trucking Right Now</span><span class="bar" aria-hidden="true"></span></a>
+      <nav class="nav-ico" aria-label="Main">
+        <a class="ilink red" href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span class="lbl">Shop</span></a>
+        <a class="ilink red" href="index.html#deals"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg><span class="lbl">Deals</span></a>
+        <a class="ilink red" href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg><span class="lbl">Fuel Calc</span></a>
+      </nav>
+      <form class="search" role="search" onsubmit="location.href='index.html#shop';return false;">
+        <label class="sr" for="q">Search gear</label>
+        <input id="q" type="search" placeholder="What are you looking for today?" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      </form>
+      <div class="acct">
+        <a class="ilink" href="#" aria-label="Account (coming soon)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4.2"/><path d="M3.8 21c1.2-4.2 4.4-6.4 8.2-6.4s7 2.2 8.2 6.4" stroke-linecap="round"/></svg><span class="lbl">Account</span></a>
+        <a class="ilink" href="#" aria-label="Saved gear (coming soon)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2.5 3.5h3l2.4 11.2h10.6l2.2-8H6.6"/><circle cx="9.5" cy="19.5" r="1.6"/><circle cx="17" cy="19.5" r="1.6"/></svg><span class="lbl">Saved</span><span class="cnt">0</span></a>
+      </div>
+    </div>
+    <div class="subnav"><div class="wrap"><nav aria-label="Categories">
+      <a class="hot" href="index.html#deals">Gear Deals</a>
+      <a href="fuel.html">Fuel Calculator</a>
+      <a href="index.html#shop">Hi-Vis</a>
+      <a href="index.html#shop">Men's Workwear</a>
+      <a href="index.html#shop">Women's Workwear</a>
+      <a href="index.html#shop">Cold Weather</a>
+      <a href="index.html#shop">12V Appliances</a>
+      <a href="index.html#shop">Blankets &amp; Fans</a>
+      <a href="index.html#shop">Window Screens</a>
+      <a href="index.html#shop">Sunglasses</a>
+      <a href="index.html#shop">Flatbed Securement</a>
+    </nav></div></div>
+    <div class="drawer" id="drawer"><nav class="wrap" aria-label="Menu">
+      <a href="index.html#shop">Shop by Category</a><a href="index.html#deals">Gear Deals</a><a href="fuel.html">Fuel Calculator</a><a href="index.html#shop">Flatbed Securement</a><a href="index.html#about">About</a>
+    </nav></div>
+  </header>
+
+<main id="main">
+  <section class="blast" id="deals">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="left">
+          <h1>Gear Up for the Road <span class="tag">Right Now</span></h1>
+          <ul class="ylist"><li>Hi-Vis &amp; Workwear</li><li>Open Deck Outfitting</li><li>12V Cab Comforts</li><li>Sunglasses</li></ul>
+        </div>
+        <div class="hero-pic"><img src="img/hero.jpg" alt="Semi truck on a mountain highway under a big blue sky" fetchpriority="high"><span class="badge">Trucker-Run Gear Guide</span></div>
+      </div>
+      <a class="btn-y" href="#shop">Shop All Gear Categories</a>
+      <div class="deals"><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Coming<br>Soon</div><p class="line">Hi-Vis Vests &amp; Jackets</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Deals<br>Soon</div><p class="line">Men's Work Jackets &amp; Gloves</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/mens-workwear.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Deals<br>Soon</div><p class="line">Women's Workwear That Fits</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/womens-workwear.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Stay<br>Warm</div><p class="line">Cold-Weather Layers</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">12V<br>Gear</div><p class="line">Cab Coffee, Coolers &amp; More</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Cozy<br>Cab</div><p class="line">12V Blankets &amp; Fans</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Shades</div><p class="line">A Huge Sunglasses Selection</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article><article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Strap<br>Down</div><p class="line">Flatbed Securement from Northgate Cargo Control</p><p class="note">Partner deal coming soon</p></div><div class="pic"><img src="img/flatbed.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article></div>
+      <a class="btn-y" href="#shop">Shop All Gear Categories</a>
+      <div class="trio">
+        <a href="#about"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 5h13v10H1zM15 8h4l3 3.5V15h-7z"/><circle cx="5" cy="17.5" r="2.2"/><circle cx="18" cy="17.5" r="2.2"/></svg><div><b>What This Site Is <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>A trucker-run gear guide for men and women drivers, flatbed included.</span></div></a>
+        <a href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg><div><b>Free Fuel Calculator <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>Cost per mile and trip cost, with DEF if you run it.</span></div></a>
+        <a href="#about"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/></svg><div><b>No Extra Cost to You <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>Buying through our links supports the site. You pay the same price.</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec"><div class="wrap">
+    <div class="panel">
+      <div class="panel-h"><h2>Gear for Every Driver</h2><a class="btn-w" href="#shop">Shop All</a></div>
+      <div class="ptiles">
+        <a class="ptile" href="#shop"><div class="pic"><img src="img/mens-workwear.jpg" alt="Worn leather work gloves" loading="lazy"></div><div class="cap"><b>Men's Workwear <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>Tough gear for the job</span></div></a>
+        <a class="ptile" href="#shop"><div class="pic"><img src="img/womens-workwear.jpg" alt="Woman in a hi-vis vest and hard hat" loading="lazy" style="object-position:50% 25%"></div><div class="cap"><b>Women's Workwear <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>Made to fit women who drive</span></div></a>
+        <a class="ptile" href="#shop"><div class="pic"><img src="img/flatbed.jpg" alt="Ratchet strap" loading="lazy"></div><div class="cap"><b>Flatbed Drivers <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>Straps, chains &amp; tarps</span></div></a>
+        <a class="ptile" href="#shop"><div class="pic"><img src="img/ad-driver.jpg" alt="Woman at the wheel of a truck" loading="lazy" style="object-position:50% 35%"></div><div class="cap"><b>Cab Life <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></b><span>Comfort for the long haul</span></div></a>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec" style="padding-top:0"><div class="wrap">
+    <div class="info">
+      <article class="icard"><div class="pic"><img src="img/fuel-band.jpg" alt="Red semi truck on an open highway" loading="lazy" style="object-position:25% 60%"><span class="stamp">Free Tool</span></div><div class="body"><h3>Fuel Cost Calculator</h3><p>Enter fuel price, MPG and trip miles to see your cost per mile.</p><span class="rl">Works great on your phone</span><a class="btn-o" href="fuel.html">Open Calculator</a></div></article>
+      <article class="icard"><div class="pic"><img src="img/ad-tablet.jpg" alt="Worker in a hi-vis vest checking a tablet" loading="lazy"></div><div class="body"><h3>What This Site Is</h3><p>A trucker-run gear guide for drivers: men, women, and flatbed too.</p><span class="rl">Gear picks for life on the road</span><a class="btn-o" href="#about">Learn More</a></div></article>
+      <article class="icard"><div class="pic"><img src="img/flatbed.jpg" alt="Ratchet strap close-up" loading="lazy" style="object-position:50% 40%"></div><div class="body"><h3>Northgate Cargo Control</h3><p>Flatbed securement from our friends in Sacramento, California.</p><span class="rl">Affiliate link coming soon</span><a class="btn-o" aria-disabled="true">Coming Soon</a></div></article>
+      <article class="icard"><div class="pic"><img src="img/sunglasses.jpg" alt="Black sunglasses on a wooden table" loading="lazy"></div><div class="body"><h3>Sunglasses for Drivers</h3><p>A big selection of shades for glare, rain and night driving is on the way.</p><span class="rl">Links coming soon</span><a class="btn-o" aria-disabled="true">Coming Soon</a></div></article>
+    </div>
+  </div></section>
+
+  <section class="sec" style="padding-top:0"><div class="wrap">
+    <div class="black">
+      <div class="pic"><img src="img/fuel-band.jpg" alt="Red semi truck on an open highway under a clear sky" loading="lazy"></div>
+      <div class="copy"><span class="yb">Free Tool · No Sign-Up</span><h2>Fuel Cost<br>Per Mile</h2><p>Punch in your fuel price, MPG and trip miles. Add DEF if you run it. Get your cost per mile and trip cost in seconds.</p><a class="btn-r" href="fuel.html">Open the Calculator <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></a></div>
+    </div>
+  </div></section>
+
+  <section class="sec" style="padding-top:0"><div class="wrap">
+    <div class="car">
+      <div class="track">
+        <div class="lead"><b>New Gear Added Soon</b><span>Picks for life on the road</span><a class="btn-w" href="#shop">Shop All Gear</a></div>
+        <a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/ad-boots.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">Work boots for long days</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">Hi-vis safety vests</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">Insulated winter jackets</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">12V coffee makers &amp; coolers</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/bug-screens.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">Cab window bug screens</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">Polarized sunglasses</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">12V heated blankets</span><span class="s">Link coming soon</span></a><a class="pcard" href="#deals"><div class="pic"><span class="new">Soon</span><img src="img/womens-workwear.jpg" alt="" loading="lazy"></div><span class="k">Sponsored Spot</span><span class="t">Women's hi-vis workwear</span><span class="s">Link coming soon</span></a>
+      </div>
+      <button class="car-next" type="button" aria-label="Scroll right"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></button>
+    </div>
+  </div></section>
+
+  <section class="sec" id="shop" style="padding-top:0"><div class="wrap">
+    <div class="cats-box">
+      <h2 class="sec-h">Shop by Category<small>Every aisle, built around the cab, the yard and the load.</small></h2>
+      <div class="cat-grid"><a class="cat" href="#deals"><div class="pic"><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><span class="lb">Hi-Vis</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/mens-workwear.jpg" alt="" loading="lazy"></div><span class="lb">Men's Workwear</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/womens-workwear.jpg" alt="" loading="lazy"></div><span class="lb">Women's Workwear</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><span class="lb">Cold Weather</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><span class="lb">12V Appliances</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><span class="lb">Blankets &amp; Fans</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/bug-screens.jpg" alt="" loading="lazy"></div><span class="lb">Window Screens</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><span class="lb">Sunglasses</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/flatbed.jpg" alt="" loading="lazy"></div><span class="lb">Flatbed Securement</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/ad-boots.jpg" alt="" loading="lazy"></div><span class="lb">Work Boots</span></a><a class="cat" href="#deals"><div class="pic"><img src="img/ad-tablet.jpg" alt="" loading="lazy"></div><span class="lb">Safety Gear</span></a><a class="cat" href="fuel.html"><span class="new">Free</span><div class="pic"><img src="img/fuel-band.jpg" alt="" loading="lazy"></div><span class="lb">Fuel Calculator</span></a></div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="join" style="padding-top:0"><div class="wrap">
+    <div class="join">
+      <h2>Join the <span class="y">List</span></h2>
+      <p>Get a heads-up when real gear deals for drivers go live on Trucking Right Now.</p>
+      <form class="join-form" onsubmit="return false;"><label class="sr" for="em">Email</label><input id="em" type="email" placeholder="Email address" disabled><button type="button" disabled>Coming Soon</button></form>
+      <p class="fine">Sign-up isn't open yet, so nothing is collected.</p>
+    </div>
+  </div></section>
+
+  <section class="sec" style="padding-top:0"><div class="wrap">
+    <div class="brands"><h2>Shop by Brand</h2><div class="brand-row"><div class="brand-ph">Brand Partner</div><div class="brand-ph">Brand Partner</div><div class="brand-ph">Brand Partner</div><div class="brand-ph">Brand Partner</div><div class="brand-ph">Brand Partner</div><div class="brand-ph">Brand Partner</div></div></div>
+  </div></section>
+
+  <section class="sec" id="about" style="padding-top:0"><div class="wrap">
+    <div class="info">
+      <article class="icard about-card"><div class="pic">About<br>Us</div><div class="body"><h3>Run by a Working Driver</h3><p>Trucking Right Now is run by Kalissa Carver, a truck driver. The site shares gear picks for drivers and free tools for the road.</p><a class="btn-o" href="fuel.html">Try the Free Tool</a></div></article>
+      <article class="icard about-card"><div class="pic">Affiliate<br>Disclosure</div><div class="body"><h3>Straight Talk About Links</h3><p>Some links on this site will be affiliate links. If you buy through them, we may earn a commission, at no extra cost to you.</p><a class="btn-o" href="#shop">Shop Gear</a></div></article>
+      <article class="icard about-card"><div class="pic">Sponsored<br>Spots</div><div class="body"><h3>Placeholders for Now</h3><p>Spots marked “Sponsored Spot” are placeholders. No partner links, prices or offers are live yet.</p><a class="btn-o" href="#deals">See the Spots</a></div></article>
+      <article class="icard about-card"><div class="pic">Photo<br>Credits</div><div class="body"><h3>Photos via Pexels</h3><p>Free-to-use photos by Pexels photographers, credited at the bottom of every page.</p><a class="btn-o" href="#credits">View Credits</a></div></article>
+    </div>
+  </div></section>
+</main>
+
+  <section class="help" aria-label="Helpful links">
+    <div class="wrap">
+      <h2>Helpful Links</h2>
+      <div class="help-ico">
+        <a href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg>Fuel Calculator</a>
+        <a href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>Shop Gear</a>
+        <a href="index.html#deals"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Gear Deals</a>
+        <a href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 9h20v6H2z" opacity=".35"/><rect x="8" y="6" width="8" height="12" rx="2"/></svg>Flatbed Gear</a>
+        <a href="index.html#join"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7z"/></svg>Join the List</a>
+        <a href="index.html#about"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg>About Us</a>
+      </div>
+      <div class="cols">
+        <div><h3>Shop</h3><ul><li><a href="index.html#shop">Hi-Vis</a></li><li><a href="index.html#shop">Men's Workwear</a></li><li><a href="index.html#shop">Women's Workwear</a></li><li><a href="index.html#shop">Cold Weather</a></li><li><a href="index.html#shop">Sunglasses</a></li></ul></div>
+        <div><h3>Cab Comfort</h3><ul><li><a href="index.html#shop">12V Appliances</a></li><li><a href="index.html#shop">Blankets &amp; Fans</a></li><li><a href="index.html#shop">Window Screens</a></li><li><a href="index.html#shop">Flatbed Securement</a></li></ul></div>
+        <div><h3>Tools</h3><ul><li><a href="fuel.html">Fuel Cost Calculator</a></li></ul></div>
+        <div><h3>About &amp; Policies</h3><ul><li><a href="index.html#about">About Trucking Right Now</a></li><li><a href="index.html#about">Affiliate Disclosure</a></li><li><a href="index.html#about">Photo Credits</a></li></ul></div>
+      </div>
+      <div class="tagline">Built for Drivers on the Road<br><span class="mini">Trucking Right Now</span></div>
+    </div>
+  </section>
+  <footer class="bottom">
+    <div class="wrap grid">
+      <div><b>Trucking Right Now</b><p>truckingrightnow.com</p></div>
+      <div><b>&copy; 2026 Trucking Right Now</b>
+        <p>Some links on this site will be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
+        <p id="credits">Photos via Pexels: Laszlo Magyar (hero), Tom Jackson (red truck), Kateryna Babaieva, cottonbro studio, Kindel Media, Shojol Islam, Ferhat Kocakaya, Thirdman, Nishant Aneja, Ryutaro Tsukata, Impact Dog Crates, Антон Жук, JACK REDGATE, Mikael Blomkvist.</p>
+        <p>Draft preview, not published.</p></div>
+    </div>
+  </footer>
+  <script>(function(){var b=document.getElementById('menu-btn'),d=document.getElementById('drawer');b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});var n=document.querySelector('.car-next');if(n){n.addEventListener('click',function(){var t=document.querySelector('.track');t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})})}})();</script>
+
+</body>
+</html>

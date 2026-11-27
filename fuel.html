@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#CC1F16">
+  <meta name="description" content="Free fuel cost per mile calculator for truckers. Enter fuel price, MPG and trip miles. Add DEF if you use it.">
+  <title>Fuel Cost Per Mile Calculator — Trucking Right Now</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,700;0,800;0,900;1,900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="strip"><a href="index.html#about">Built for Drivers on the Road <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></a></div>
+  <header class="hdr">
+    <div class="wrap hdr-row">
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer" id="menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="brand" href="index.html" aria-label="Trucking Right Now home"><span class="wm">Trucking Right Now</span><span class="bar" aria-hidden="true"></span></a>
+      <nav class="nav-ico" aria-label="Main">
+        <a class="ilink red" href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span class="lbl">Shop</span></a>
+        <a class="ilink red" href="index.html#deals"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg><span class="lbl">Deals</span></a>
+        <a class="ilink red" href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg><span class="lbl">Fuel Calc</span></a>
+      </nav>
+      <form class="search" role="search" onsubmit="location.href='index.html#shop';return false;">
+        <label class="sr" for="q">Search gear</label>
+        <input id="q" type="search" placeholder="What are you looking for today?" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      </form>
+      <div class="acct">
+        <a class="ilink" href="#" aria-label="Account (coming soon)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4.2"/><path d="M3.8 21c1.2-4.2 4.4-6.4 8.2-6.4s7 2.2 8.2 6.4" stroke-linecap="round"/></svg><span class="lbl">Account</span></a>
+        <a class="ilink" href="#" aria-label="Saved gear (coming soon)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2.5 3.5h3l2.4 11.2h10.6l2.2-8H6.6"/><circle cx="9.5" cy="19.5" r="1.6"/><circle cx="17" cy="19.5" r="1.6"/></svg><span class="lbl">Saved</span><span class="cnt">0</span></a>
+      </div>
+    </div>
+    <div class="subnav"><div class="wrap"><nav aria-label="Categories">
+      <a class="hot" href="index.html#deals">Gear Deals</a>
+      <a href="fuel.html">Fuel Calculator</a>
+      <a href="index.html#shop">Hi-Vis</a>
+      <a href="index.html#shop">Men's Workwear</a>
+      <a href="index.html#shop">Women's Workwear</a>
+      <a href="index.html#shop">Cold Weather</a>
+      <a href="index.html#shop">12V Appliances</a>
+      <a href="index.html#shop">Blankets &amp; Fans</a>
+      <a href="index.html#shop">Window Screens</a>
+      <a href="index.html#shop">Sunglasses</a>
+      <a href="index.html#shop">Flatbed Securement</a>
+    </nav></div></div>
+    <div class="drawer" id="drawer"><nav class="wrap" aria-label="Menu">
+      <a href="index.html#shop">Shop by Category</a><a href="index.html#deals">Gear Deals</a><a href="fuel.html">Fuel Calculator</a><a href="index.html#shop">Flatbed Securement</a><a href="index.html#about">About</a>
+    </nav></div>
+  </header>
+
+<main id="main">
+  <section class="blast">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="left">
+          <h1>Fuel Cost <span class="tag">Per Mile</span></h1>
+          <ul class="ylist"><li>Enter fuel price, MPG &amp; miles</li><li>Add DEF if you run it</li><li>Results update as you type</li></ul>
+        </div>
+        <div class="hero-pic"><img src="img/fuel-band.jpg" alt="Red semi truck on an open highway" style="object-position:30% 60%"><span class="badge">Free Tool · No Sign-Up</span></div>
+      </div>
+      <div class="calc-wrap">
+        <div class="card">
+          <h2>Your Numbers</h2>
+          <form id="calc-form" class="calc-form" novalidate>
+        <div class="grid">
+          <label>
+            Fuel price
+            <input id="fuel-price" name="fuelPrice" type="number" inputmode="decimal" min="0" step="0.001" placeholder="4.00" required>
+            <span class="hint">Dollars per gallon</span>
+          </label>
+
+          <label>
+            Miles per gallon
+            <input id="mpg" name="mpg" type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="7.0" required>
+            <span class="hint">Average MPG for this truck or trip</span>
+          </label>
+
+          <label>
+            Trip miles
+            <input id="miles" name="miles" type="number" inputmode="decimal" min="0" step="0.1" placeholder="500" required>
+            <span class="hint">Total miles for the trip or period</span>
+          </label>
+
+          <label class="toggle">
+            <input id="include-def" name="includeDef" type="checkbox">
+            <span>
+              Include DEF
+              <span class="hint">Optional. Many diesel trucks use about 2–4% of diesel volume as DEF.</span>
+            </span>
+          </label>
+
+          <div id="def-fields">
+            <label>
+              DEF price
+              <input id="def-price" name="defPrice" type="number" inputmode="decimal" min="0" step="0.001" placeholder="3.00">
+              <span class="hint">Dollars per gallon</span>
+            </label>
+            <label>
+              DEF use
+              <input id="def-rate" name="defRate" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="3" placeholder="3">
+              <span class="hint">Percent of diesel gallons</span>
+            </label>
+          </div>
+
+          <div class="actions">
+            <button type="reset">Clear</button>
+          </div>
+        </div>
+      </form>
+          <div id="results" hidden>
+            <div class="results-cards" aria-live="polite">
+              <div class="result-card"><h2>Cost per mile</h2><div id="cost-per-mile" class="value"></div><div id="cpm-note" class="sub"></div></div>
+              <div class="result-card"><h2>Trip fuel cost</h2><div id="trip-cost" class="value"></div><div id="trip-note" class="sub"></div></div>
+              <div class="result-card span"><h2>Breakdown</h2><div id="breakdown" class="sub"></div></div>
+            </div>
+          </div>
+          <p id="error" class="error" role="alert"></p>
+          <p class="calc-note">Estimates only. Actual cost depends on idle time, terrain, load, weather and posted pump prices. DEF use varies by engine and conditions.</p>
+        </div>
+        <aside class="side deals" aria-label="Sponsored spots">
+          <article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Cozy<br>Cab</div><p class="line">12V Blankets &amp; Fans</p></div><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article>
+          <article class="deal"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>Sponsored Spot</span><div class="big">Shades</div><p class="line">Sunglasses for Drivers</p></div><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><div class="foot">Link Coming Soon <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></article>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section class="sec"><div class="wrap">
+    <div class="cats-box">
+      <h2 class="sec-h">Shop by Category</h2>
+      <div class="cat-grid">
+        <a class="cat" href="index.html#shop"><div class="pic"><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><span class="lb">Hi-Vis</span></a>
+        <a class="cat" href="index.html#shop"><div class="pic"><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><span class="lb">Cold Weather</span></a>
+        <a class="cat" href="index.html#shop"><div class="pic"><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><span class="lb">12V Appliances</span></a>
+        <a class="cat" href="index.html#shop"><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><span class="lb">Blankets &amp; Fans</span></a>
+        <a class="cat" href="index.html#shop"><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><span class="lb">Sunglasses</span></a>
+        <a class="cat" href="index.html#shop"><div class="pic"><img src="img/flatbed.jpg" alt="" loading="lazy"></div><span class="lb">Flatbed Securement</span></a>
+      </div>
+    </div>
+  </div></section>
+</main>
+<script>
+    (function () {
+      const form = document.getElementById("calc-form");
+      const includeDef = document.getElementById("include-def");
+      const defFields = document.getElementById("def-fields");
+      const results = document.getElementById("results");
+      const errorEl = document.getElementById("error");
+
+      function money(n, digits) {
+        return n.toLocaleString("en-US", {
+          style: "currency",
+          currency: "USD",
+          minimumFractionDigits: digits,
+          maximumFractionDigits: digits
+        });
+      }
+
+      function number(n, digits) {
+        return n.toLocaleString("en-US", {
+          minimumFractionDigits: digits,
+          maximumFractionDigits: digits
+        });
+      }
+
+      function readNumber(id) {
+        const raw = document.getElementById(id).value.trim();
+        if (raw === "") return null;
+        const n = Number(raw);
+        return Number.isFinite(n) ? n : NaN;
+      }
+
+      window.calculateFuelCost = function (fuelPrice, mpg, miles, defPrice, defRate) {
+        if (!(mpg > 0) || !(miles >= 0) || !(fuelPrice >= 0)) {
+          throw new Error("Enter a fuel price, an MPG greater than zero, and trip miles.");
+        }
+        const dieselGallons = miles / mpg;
+        const dieselCost = dieselGallons * fuelPrice;
+        const dieselCpm = miles === 0 ? 0 : dieselCost / miles;
+
+        const result = {
+          dieselGallons: dieselGallons,
+          dieselCost: dieselCost,
+          dieselCpm: dieselCpm,
+          defGallons: 0,
+          defCost: 0,
+          defCpm: 0,
+          totalCost: dieselCost,
+          totalCpm: dieselCpm,
+          includesDef: false
+        };
+
+        if (defPrice != null && defRate != null) {
+          if (!(defPrice >= 0) || !(defRate >= 0)) {
+            throw new Error("Enter a DEF price and a DEF use percent of 0 or more.");
+          }
+          result.includesDef = true;
+          result.defGallons = dieselGallons * (defRate / 100);
+          result.defCost = result.defGallons * defPrice;
+          result.defCpm = miles === 0 ? 0 : result.defCost / miles;
+          result.totalCost = dieselCost + result.defCost;
+          result.totalCpm = miles === 0 ? 0 : result.totalCost / miles;
+        }
+
+        return result;
+      };
+
+      function render() {
+        errorEl.textContent = "";
+        const fuelPrice = readNumber("fuel-price");
+        const mpg = readNumber("mpg");
+        const miles = readNumber("miles");
+        const useDef = includeDef.checked;
+
+        if (fuelPrice === null && mpg === null && miles === null && !useDef) {
+          results.hidden = true;
+          return;
+        }
+        if (fuelPrice === null || mpg === null || miles === null) {
+          results.hidden = true;
+          return;
+        }
+
+        let defPrice = null;
+        let defRate = null;
+        if (useDef) {
+          defPrice = readNumber("def-price");
+          defRate = readNumber("def-rate");
+          if (defPrice === null || defRate === null) {
+            results.hidden = true;
+            return;
+          }
+        }
+
+        try {
+          const out = window.calculateFuelCost(fuelPrice, mpg, miles, defPrice, defRate);
+          results.hidden = false;
+          document.getElementById("cost-per-mile").textContent = money(out.totalCpm, 3);
+          document.getElementById("trip-cost").textContent = money(out.totalCost, 2);
+          document.getElementById("cpm-note").textContent = out.includesDef
+            ? "Diesel plus DEF"
+            : "Diesel only";
+          document.getElementById("trip-note").textContent = out.includesDef
+            ? "Fuel and DEF for this trip"
+            : "Fuel only for this trip";
+
+          const lines = [
+            number(out.dieselGallons, 2) + " gal diesel · " + money(out.dieselCost, 2) +
+              " · " + money(out.dieselCpm, 3) + " per mile"
+          ];
+          if (out.includesDef) {
+            lines.push(
+              number(out.defGallons, 2) + " gal DEF · " + money(out.defCost, 2) +
+                " · " + money(out.defCpm, 3) + " per mile"
+            );
+          }
+          document.getElementById("breakdown").innerHTML = lines.join("<br>");
+        } catch (err) {
+          results.hidden = true;
+          errorEl.textContent = err.message;
+        }
+      }
+
+      function syncDef() {
+        defFields.classList.toggle("open", includeDef.checked);
+        render();
+      }
+
+      function fillFromQuery() {
+        const params = new URLSearchParams(window.location.search);
+        const map = {
+          fuel: "fuel-price",
+          mpg: "mpg",
+          miles: "miles",
+          defPrice: "def-price",
+          defRate: "def-rate"
+        };
+        Object.keys(map).forEach(function (key) {
+          if (params.has(key)) document.getElementById(map[key]).value = params.get(key);
+        });
+        if (params.get("def") === "1" || params.has("defPrice") || params.has("defRate")) {
+          includeDef.checked = true;
+          defFields.classList.add("open");
+        }
+      }
+
+      includeDef.addEventListener("change", syncDef);
+      form.addEventListener("input", render);
+      form.addEventListener("reset", function () {
+        window.setTimeout(function () {
+          defFields.classList.remove("open");
+          results.hidden = true;
+          errorEl.textContent = "";
+        }, 0);
+      });
+
+      fillFromQuery();
+      render();
+    })();
+  </script>
+
+  <section class="help" aria-label="Helpful links">
+    <div class="wrap">
+      <h2>Helpful Links</h2>
+      <div class="help-ico">
+        <a href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg>Fuel Calculator</a>
+        <a href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>Shop Gear</a>
+        <a href="index.html#deals"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Gear Deals</a>
+        <a href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 9h20v6H2z" opacity=".35"/><rect x="8" y="6" width="8" height="12" rx="2"/></svg>Flatbed Gear</a>
+        <a href="index.html#join"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7z"/></svg>Join the List</a>
+        <a href="index.html#about"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg>About Us</a>
+      </div>
+      <div class="cols">
+        <div><h3>Shop</h3><ul><li><a href="index.html#shop">Hi-Vis</a></li><li><a href="index.html#shop">Men's Workwear</a></li><li><a href="index.html#shop">Women's Workwear</a></li><li><a href="index.html#shop">Cold Weather</a></li><li><a href="index.html#shop">Sunglasses</a></li></ul></div>
+        <div><h3>Cab Comfort</h3><ul><li><a href="index.html#shop">12V Appliances</a></li><li><a href="index.html#shop">Blankets &amp; Fans</a></li><li><a href="index.html#shop">Window Screens</a></li><li><a href="index.html#shop">Flatbed Securement</a></li></ul></div>
+        <div><h3>Tools</h3><ul><li><a href="fuel.html">Fuel Cost Calculator</a></li></ul></div>
+        <div><h3>About &amp; Policies</h3><ul><li><a href="index.html#about">About Trucking Right Now</a></li><li><a href="index.html#about">Affiliate Disclosure</a></li><li><a href="index.html#about">Photo Credits</a></li></ul></div>
+      </div>
+      <div class="tagline">Built for Drivers on the Road<br><span class="mini">Trucking Right Now</span></div>
+    </div>
+  </section>
+  <footer class="bottom">
+    <div class="wrap grid">
+      <div><b>Trucking Right Now</b><p>truckingrightnow.com</p></div>
+      <div><b>&copy; 2026 Trucking Right Now</b>
+        <p>Some links on this site will be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
+        <p id="credits">Photos via Pexels: Laszlo Magyar (hero), Tom Jackson (red truck), Kateryna Babaieva, cottonbro studio, Kindel Media, Shojol Islam, Ferhat Kocakaya, Thirdman, Nishant Aneja, Ryutaro Tsukata, Impact Dog Crates, Антон Жук, JACK REDGATE, Mikael Blomkvist.</p>
+        <p>Draft preview, not published.</p></div>
+    </div>
+  </footer>
+  <script>(function(){var b=document.getElementById('menu-btn'),d=document.getElementById('drawer');b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});var n=document.querySelector('.car-next');if(n){n.addEventListener('click',function(){var t=document.querySelector('.track');t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})})}})();</script>
+
+</body>
+</html>
