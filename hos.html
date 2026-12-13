@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#CC1F16">
+  <meta name="description" content="See your 11-hour, 14-hour, 30-minute break and 60/70-hour cycle limits at a glance.">
+  <title>HOS Planner — Trucking Right Now</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,700;0,800;0,900;1,900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="strip"><a href="about.html">Built for Drivers on the Road <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></a></div>
+  <header class="hdr">
+    <div class="wrap hdr-row">
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer" id="menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="brand" href="index.html" aria-label="Trucking Right Now home"><span class="wm">Trucking Right Now</span><span class="bar" aria-hidden="true"></span></a>
+      <nav class="nav-ico" aria-label="Main">
+        <a class="ilink red" href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span class="lbl">Shop</span></a>
+        <a class="ilink red" href="tools.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span class="lbl">Tools</span></a>
+        <a class="ilink red" href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg><span class="lbl">Fuel Calc</span></a>
+        <a class="ilink red" href="ifta.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span class="lbl">IFTA Calc</span></a>
+      </nav>
+      <form class="search" role="search" action="search.html" method="get">
+        <label class="sr" for="q">Search the site</label>
+        <input id="q" name="q" type="search" placeholder="Search gear and tools" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      </form>
+      <div class="acct">
+        <a class="ilink" href="about.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg><span class="lbl">About</span></a>
+        <a class="ilink" href="https://x.com/truckinrightnow" target="_blank" rel="noopener" aria-label="Follow on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6l-4.7-6.1L5.9 22H3l7-8L2.6 2h6.1l4.2 5.6zm-1 18h1.6L7.8 3.9H6.1z"/></svg><span class="lbl">Follow</span></a>
+      </div>
+    </div>
+    <div class="subnav"><div class="wrap"><nav aria-label="Categories">
+      <a class="hot" href="tools.html">Free Tools</a>
+      <a href="fuel.html">Fuel Calculator</a>
+      <a href="ifta.html">IFTA Calculator</a>
+      <a href="hi-vis.html">Hi-Vis</a>
+      <a href="work-jackets-gloves.html">Jackets &amp; Gloves</a>
+      <a href="fitted-workwear.html">Fitted Workwear</a>
+      <a href="cold-weather.html">Cold Weather</a>
+      <a href="12v-appliances.html">12V Appliances</a>
+      <a href="blankets-fans.html">Blankets &amp; Fans</a>
+      <a href="bug-screens.html">Window Screens</a>
+      <a href="sunglasses.html">Sunglasses</a>
+      <a href="flatbed.html">Flatbed Securement</a>
+    </nav></div></div>
+    <div class="drawer" id="drawer"><nav class="wrap" aria-label="Menu">
+      <a href="index.html">Home</a><a href="index.html#shop">Shop by Category</a><a href="tools.html">Free Tools</a><a href="fuel.html">Fuel Calculator</a><a href="ifta.html">IFTA Calculator</a><a href="flatbed.html">Flatbed Securement</a><a href="about.html">About</a>
+    </nav></div>
+  </header>
+
+<main id="main"><section class="blast"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">◂ Home</a><span class="sep">/</span><a href="tools.html">Free Tools</a><span class="sep">/</span><span>HOS Planner</span></nav><div class="hero-top"><div class="left"><h1>HOS <span class="tag">Planner</span></h1><ul class="ylist"><li>11-hour driving limit</li><li>14-hour window and 30-minute break</li><li>60/70-hour cycle and restart</li></ul></div><div class="hero-pic"><img src="img/hero.jpg" alt="Semi truck on a mountain highway" style="object-position:50% 55%" fetchpriority="high"><span class="badge">Free Tool · No Sign-Up</span></div></div></div></section><section class="sec"><div class="wrap"><div class="calc-wrap"><div class="card"><h2>Your Shift</h2><form id="f" class="calc-form" novalidate onsubmit="return false;"><div class="grid">
+<label>Cycle rule<select id="cyc" class="plain tool-sel"><option value="70">70 hours in 8 days</option><option value="60">60 hours in 7 days</option></select><span class="hint">Most carriers that run daily use 70/8</span></label>
+<label>Came on duty at<input id="start" type="time" value="06:00"><span class="hint">After at least 10 straight hours off duty</span></label>
+<label>Time now<input id="now" type="time" value="12:00"><span class="hint">Your current local time</span></label>
+<label>Driving hours used since coming on duty<input id="drv" type="number" inputmode="decimal" min="0" step="0.01" placeholder="6.5"><span class="hint">Example: 6.5 means 6 hours 30 minutes</span></label>
+<label>Driving hours since your last 30-minute break<input id="brk" type="number" inputmode="decimal" min="0" step="0.01" placeholder="6.5"><span class="hint">A break is 30 straight minutes not driving</span></label>
+<label>Hours on duty in your cycle so far<input id="cycle" type="number" inputmode="decimal" min="0" step="0.01" placeholder="48"><span class="hint">Last 8 days (or 7 for 60/7), counting driving and other on-duty time</span></label>
+<label class="toggle"><input id="adv" type="checkbox"><span>Adverse driving conditions<span class="hint">Adds up to 2 hours to the 11-hour driving limit and 14-hour window when conditions were not known at dispatch.</span></span></label>
+<div class="actions full"><button type="button" id="usenow">Use the time right now</button> <button type="reset">Clear</button></div></div></form><div id="res" hidden class="results-cards" aria-live="polite">
+<div class="result-card" id="lim-card"><h2>You can still drive</h2><div class="value" id="left"></div><div class="sub" id="why"></div></div>
+<div class="result-card"><h2>Stop driving by</h2><div class="value md" id="stopby"></div><div class="sub" id="stopnote"></div></div>
+<div class="result-card span"><h2>Your limits</h2><ul class="res-list" id="lims"></ul></div></div>
+<div class="shop-box"><h2 class="sub-h">34-Hour Restart</h2>
+<form id="rf" class="calc-form" novalidate onsubmit="return false;"><div class="grid"><label>Off duty since<input id="roff" type="datetime-local"><span class="hint">When your 34 straight hours off duty began</span></label></div></form>
+<div id="rres" class="notebox" hidden aria-live="polite"></div></div>
+<div class="shop-box"><h2 class="sub-h">The Rules in Short</h2><ul class="checks">
+<li><b>11-hour driving limit:</b> up to 11 hours of driving after 10 straight hours off duty.</li>
+<li><b>14-hour window:</b> you may not drive after the 14th hour from coming on duty. Off-duty time does not extend it.</li>
+<li><b>30-minute break:</b> required after 8 cumulative hours of driving without at least a 30-minute interruption. Any 30 straight minutes not driving counts (on duty not driving, off duty or sleeper berth).</li>
+<li><b>60/70-hour limit:</b> no driving after 60 hours on duty in 7 days or 70 hours in 8 days. A 34 or more straight hours off duty restarts the clock.</li>
+<li><b>Sleeper berth split:</b> the 10 off-duty hours can be split into two periods, one at least 7 straight hours in the sleeper berth and the other at least 2 hours, off duty or in the sleeper. Together they must add up to at least 10 hours.</li>
+<li><b>Short-haul exception:</b> within 150 air-miles of your work location, back within 14 hours.</li></ul>
+<p class="calc-note">Source: FMCSA summary of hours of service regulations for property-carrying drivers (49 CFR 395). Some operations have different rules.</p></div><p id="err" class="error" role="alert"></p><p class="calc-note"><b>This is a planning aid, not your legal record.</b> Your ELD is the official record. The planner does not model sleeper berth splits, the short-haul exception or other special rules, and assumes any break you take is off duty.</p></div><script>var $=function(i){return document.getElementById(i)};
+function num(i){var r=$(i).value.trim();if(r==='')return null;var n=Number(r);return isFinite(n)?n:NaN}
+function money(n,d){d=d==null?2:d;return n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:d,maximumFractionDigits:d})}
+function fmt(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function hm(h){var m=Math.round(h*60);var s=m<0?'-':'';m=Math.abs(m);return s+Math.floor(m/60)+' h '+('0'+(m%60)).slice(-2)+' m'}
+function clock(min){min=((Math.round(min)%1440)+1440)%1440;var h=Math.floor(min/60),m=min%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+('0'+m).slice(-2)+' '+ap}
+window.hosPlan=function(o){var drv=o.adverse?13:11,win=o.adverse?16:14;var drivingLeft=Math.max(0,drv-o.driven);var nowAdj=o.nowMin<o.startMin?o.nowMin+1440:o.nowMin;var windowLeft=Math.max(0,(o.startMin+win*60-nowAdj)/60);var cycleLeft=Math.max(0,o.cycleLimit-o.cycleUsed);var breakIn=8-o.sinceBreak;
+var mx=Math.min(drivingLeft,windowLeft,cycleLeft);var needBreak=false,total=mx,limit='';
+if(breakIn<=0){needBreak=true;total=0;limit='break'}else if(breakIn<mx){needBreak=true;total=breakIn+Math.max(0,Math.min(drivingLeft-breakIn,windowLeft-0.5-breakIn,cycleLeft-breakIn))}
+var arr=[['11-hour driving limit',drivingLeft],['14-hour window',windowLeft],['Cycle hours',cycleLeft]];
+if(!limit){var m=Math.min(drivingLeft,windowLeft,cycleLeft);limit=drivingLeft===m?(o.adverse?'13-hour driving limit':'11-hour driving limit'):(windowLeft===m?(o.adverse?'16-hour window':'14-hour window'):'cycle hours')}
+return {drivingLeft:drivingLeft,windowLeft:windowLeft,cycleLeft:cycleLeft,breakIn:breakIn,needBreak:needBreak,total:total,limit:limit,windowEndMin:o.startMin+win*60,stopByMin:o.nowMin+(total+(needBreak&&total>0?0.5:0))*60}};
+window.hosRestart=function(hoursOff){return {ready:hoursOff>=34,remaining:Math.max(0,34-hoursOff)}};
+(function(){var res=$('res');function tm(id){var v=$(id).value;if(!v)return null;var p=v.split(':');return (+p[0])*60+(+p[1])}
+function run(){$('err').textContent='';var s=tm('start'),n=tm('now'),dr=num('drv'),bk=num('brk'),cy=num('cycle');if(s==null||n==null||dr==null||bk==null||cy==null){res.hidden=true;return}
+if(!(dr>=0)||!(bk>=0)||!(cy>=0)){res.hidden=true;$('err').textContent='Hours cannot be negative.';return}
+var o={cycleLimit:+$('cyc').value,startMin:s,nowMin:n,driven:dr,sinceBreak:bk,cycleUsed:cy,adverse:$('adv').checked};var r=window.hosPlan(o);res.hidden=false;
+$('left').textContent=hm(r.total);$('lim-card').className='result-card '+(r.total>0?'':'bad');
+$('why').textContent=r.total<=0?(r.needBreak&&r.breakIn<=0?'Take a 30-minute break before you drive again':'Out of '+r.limit):'Limited by your '+r.limit+(r.needBreak?', including a 30-minute break':'');
+$('stopby').textContent=clock(r.stopByMin);$('stopnote').textContent=r.total>0?'If you drive straight from now'+(r.needBreak?' and take your break':''):'You cannot drive more right now';
+var L=[['Driving left ('+(o.adverse?13:11)+'-hour limit)',hm(r.drivingLeft)],['14-hour window closes ('+(o.adverse?'16-hour with adverse conditions':'14-hour')+')',clock(r.windowEndMin)+' ('+hm(r.windowLeft)+' left)'],['30-minute break due after more driving of',r.breakIn<=0?'Due now':hm(r.breakIn)],['Cycle hours left ('+o.cycleLimit+')',hm(r.cycleLeft)]];
+$('lims').innerHTML=L.map(function(x){return '<li><span>'+x[0]+'</span><b>'+x[1]+'</b></li>'}).join('')}
+['cyc','start','now','drv','brk','cycle','adv'].forEach(function(i){$(i).addEventListener('input',run);$(i).addEventListener('change',run)});
+$('usenow').addEventListener('click',function(){var d=new Date();$('now').value=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);run()});
+$('f').addEventListener('reset',function(){setTimeout(function(){res.hidden=true;$('err').textContent=''},0)});
+function rr(){var v=$('roff').value,b=$('rres');if(!v){b.hidden=true;return}var t=new Date(v);if(isNaN(t)){b.hidden=true;return}var rdy=new Date(t.getTime()+34*3600000);b.hidden=false;b.innerHTML='<b>Restart ready at</b> '+rdy.toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+'<br>That is 34 straight hours after your off-duty start. Your 60/70-hour cycle resets once you have 34 or more consecutive hours off duty.'}
+$('roff').addEventListener('input',rr);run()})();</script><aside class="side deals" aria-label="Related pages"><a class="deal" href="load-profit.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Load<br>Profit</div><p class="line">Load Profit Calculator</p></div><div class="pic"><img src="img/ad-driver.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a><a class="deal" href="per-diem.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Per<br>Diem</div><p class="line">Per Diem Calculator</p></div><div class="pic"><img src="img/fuel-band.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a><a class="deal" href="ifta.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">IFTA<br>Tax</div><p class="line">IFTA Calculator</p></div><div class="pic"><img src="img/hero.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a></aside></div></div></section><section class="sec"><div class="wrap"><div class="cats-box"><h2 class="sec-h">Shop by Category<small>Every aisle, built around the cab, the yard and the load.</small></h2><div class="cat-grid"><a class="cat" href="hi-vis.html"><div class="pic"><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><span class="lb">Hi-Vis</span></a><a class="cat" href="work-jackets-gloves.html"><div class="pic"><img src="img/mens-workwear.jpg" alt="" loading="lazy"></div><span class="lb">Jackets &amp; Gloves</span></a><a class="cat" href="fitted-workwear.html"><div class="pic"><img src="img/womens-workwear.jpg" alt="" loading="lazy"></div><span class="lb">Fitted Workwear</span></a><a class="cat" href="cold-weather.html"><div class="pic"><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><span class="lb">Cold Weather</span></a><a class="cat" href="12v-appliances.html"><div class="pic"><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><span class="lb">12V Appliances</span></a><a class="cat" href="blankets-fans.html"><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><span class="lb">Blankets &amp; Fans</span></a><a class="cat" href="bug-screens.html"><div class="pic"><img src="img/bug-screens.jpg" alt="" loading="lazy"></div><span class="lb">Window Screens</span></a><a class="cat" href="sunglasses.html"><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><span class="lb">Sunglasses</span></a><a class="cat" href="flatbed.html"><div class="pic"><img src="img/flatbed.jpg" alt="" loading="lazy"></div><span class="lb">Flatbed Securement</span></a><a class="cat" href="work-boots.html"><div class="pic"><img src="img/ad-boots.jpg" alt="" loading="lazy"></div><span class="lb">Work Boots</span></a><a class="cat" href="safety-gear.html"><div class="pic"><img src="img/ad-tablet.jpg" alt="" loading="lazy"></div><span class="lb">Safety Gear</span></a><a class="cat" href="fuel.html"><span class="new">Free</span><div class="pic"><img src="img/fuel-band.jpg" alt="" loading="lazy"></div><span class="lb">Fuel Calculator</span></a></div></div></div></section></main>
+  <section class="help" aria-label="Helpful links">
+    <div class="wrap">
+      <h2>Helpful Links</h2>
+      <div class="help-ico">
+        <a href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg>Fuel Calculator</a>
+        <a href="ifta.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>IFTA Calculator</a>
+        <a href="load-profit.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Load Profit</a>
+        <a href="per-diem.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>Per Diem</a>
+        <a href="flatbed.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 9h20v6H2z" opacity=".35"/><rect x="8" y="6" width="8" height="12" rx="2"/></svg>Flatbed Gear</a>
+        <a href="https://x.com/truckinrightnow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6l-4.7-6.1L5.9 22H3l7-8L2.6 2h6.1l4.2 5.6zm-1 18h1.6L7.8 3.9H6.1z"/></svg>Follow on X</a>
+        <a href="about.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg>About Us</a>
+      </div>
+      <div class="cols">
+        <div><h3>Shop</h3><ul><li><a href="hi-vis.html">Hi-Vis</a></li><li><a href="work-jackets-gloves.html">Jackets &amp; Gloves</a></li><li><a href="fitted-workwear.html">Fitted Workwear</a></li><li><a href="cold-weather.html">Cold Weather</a></li><li><a href="sunglasses.html">Sunglasses</a></li><li><a href="work-boots.html">Work Boots</a></li></ul></div>
+        <div><h3>Cab Comfort</h3><ul><li><a href="12v-appliances.html">12V Appliances</a></li><li><a href="blankets-fans.html">Blankets &amp; Fans</a></li><li><a href="bug-screens.html">Window Screens</a></li><li><a href="flatbed.html">Flatbed Securement</a></li><li><a href="safety-gear.html">Safety Gear</a></li></ul></div>
+        <div><h3>Tools</h3><ul><li><a href="fuel.html">Fuel Cost Calculator</a></li><li><a href="ifta.html">IFTA Calculator</a></li><li><a href="load-profit.html">Load Profit Calculator</a></li><li><a href="cost-per-mile.html">Cost Per Mile</a></li><li><a href="hos.html">HOS Planner</a></li><li><a href="per-diem.html">Per Diem Calculator</a></li><li><a href="deductions.html">1099 Deductions</a></li></ul></div>
+        <div><h3>About &amp; Policies</h3><ul><li><a href="about.html">About Trucking Right Now</a></li><li><a href="disclosure.html">Affiliate Disclosure</a></li><li><a href="picks.html">How We Pick Gear</a></li><li><a href="credits.html">Photo Credits</a></li></ul></div>
+      </div>
+      <div class="tagline">Built for Drivers on the Road<br><span class="mini">Trucking Right Now</span></div>
+    </div>
+  </section>
+  <footer class="bottom">
+    <div class="wrap grid">
+      <div><b>Trucking Right Now</b><p>truckingrightnow.com</p><p><a href="index.html">Back to Home</a></p></div>
+      <div><b>&copy; 2026 Trucking Right Now</b>
+        <p>Some links on this site may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you. <a href="disclosure.html">Read the disclosure.</a></p>
+        <p id="credits">Photos via Pexels: Laszlo Magyar (hero), Tom Jackson (red truck), Kateryna Babaieva, cottonbro studio, Kindel Media, Shojol Islam, Ferhat Kocakaya, Thirdman, Nishant Aneja, Ryutaro Tsukata, Impact Dog Crates, Антон Жук, JACK REDGATE, Mikael Blomkvist. Northgate Cargo Control product photos courtesy of Northgate Cargo Control. <a href="credits.html">Full credits</a></p>
+        <p>Tools give estimates for planning. They are not legal, tax or compliance advice.</p></div>
+    </div>
+  </footer>
+  <script>(function(){var b=document.getElementById('menu-btn'),d=document.getElementById('drawer');b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});var n=document.querySelector('.car-next');if(n){n.addEventListener('click',function(){var t=document.querySelector('.track');t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})})}})();</script>
+
+</body>
+</html>

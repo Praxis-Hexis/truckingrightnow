@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#CC1F16">
+  <meta name="description" content="Free IFTA calculator for truckers. Enter quarter miles and gallons, add each state, and estimate your IFTA fuel tax due or refund. No sign-up.">
+  <title>IFTA Calculator — Quarterly Fuel Tax Estimator — Trucking Right Now</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,700;0,800;0,900;1,900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="strip"><a href="about.html">Built for Drivers on the Road <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></a></div>
+  <header class="hdr">
+    <div class="wrap hdr-row">
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer" id="menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="brand" href="index.html" aria-label="Trucking Right Now home"><span class="wm">Trucking Right Now</span><span class="bar" aria-hidden="true"></span></a>
+      <nav class="nav-ico" aria-label="Main">
+        <a class="ilink red" href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span class="lbl">Shop</span></a>
+        <a class="ilink red" href="tools.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span class="lbl">Tools</span></a>
+        <a class="ilink red" href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg><span class="lbl">Fuel Calc</span></a>
+        <a class="ilink red" href="ifta.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span class="lbl">IFTA Calc</span></a>
+      </nav>
+      <form class="search" role="search" action="search.html" method="get">
+        <label class="sr" for="q">Search the site</label>
+        <input id="q" name="q" type="search" placeholder="Search gear and tools" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      </form>
+      <div class="acct">
+        <a class="ilink" href="about.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg><span class="lbl">About</span></a>
+        <a class="ilink" href="https://x.com/truckinrightnow" target="_blank" rel="noopener" aria-label="Follow on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6l-4.7-6.1L5.9 22H3l7-8L2.6 2h6.1l4.2 5.6zm-1 18h1.6L7.8 3.9H6.1z"/></svg><span class="lbl">Follow</span></a>
+      </div>
+    </div>
+    <div class="subnav"><div class="wrap"><nav aria-label="Categories">
+      <a class="hot" href="tools.html">Free Tools</a>
+      <a href="fuel.html">Fuel Calculator</a>
+      <a href="ifta.html">IFTA Calculator</a>
+      <a href="hi-vis.html">Hi-Vis</a>
+      <a href="work-jackets-gloves.html">Jackets &amp; Gloves</a>
+      <a href="fitted-workwear.html">Fitted Workwear</a>
+      <a href="cold-weather.html">Cold Weather</a>
+      <a href="12v-appliances.html">12V Appliances</a>
+      <a href="blankets-fans.html">Blankets &amp; Fans</a>
+      <a href="bug-screens.html">Window Screens</a>
+      <a href="sunglasses.html">Sunglasses</a>
+      <a href="flatbed.html">Flatbed Securement</a>
+    </nav></div></div>
+    <div class="drawer" id="drawer"><nav class="wrap" aria-label="Menu">
+      <a href="index.html">Home</a><a href="index.html#shop">Shop by Category</a><a href="tools.html">Free Tools</a><a href="fuel.html">Fuel Calculator</a><a href="ifta.html">IFTA Calculator</a><a href="flatbed.html">Flatbed Securement</a><a href="about.html">About</a>
+    </nav></div>
+  </header>
+
+<main id="main">
+  <section class="blast">
+    <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">◂ Home</a><span class="sep">/</span><a href="tools.html">Free Tools</a><span class="sep">/</span><span>IFTA Calculator</span></nav>
+      <div class="hero-top">
+        <div class="left">
+          <h1>IFTA <span class="tag">Calculator</span></h1>
+          <ul class="ylist"><li>Enter quarter miles &amp; gallons</li><li>Add each state you drove</li><li>See tax due or refund</li></ul>
+        </div>
+        <div class="hero-pic"><img src="img/hero.jpg" alt="Semi truck on a mountain highway under a big blue sky" style="object-position:50% 55%"><span class="badge">Free Tool · No Sign-Up</span></div>
+      </div>
+      <div class="calc-wrap">
+        <div class="card ifta">
+          <h2>Quarter Totals</h2>
+          <form id="ifta-form" class="calc-form" novalidate onsubmit="return false;">
+            <div class="grid">
+              <label>
+                Quarter (rate matrix)
+                <select id="ifta-quarter"></select>
+                <span class="hint" id="ifta-qhint"></span>
+              </label>
+              <label>
+                Total miles, all states
+                <input id="ifta-total-miles" type="number" inputmode="decimal" min="0" step="1" placeholder="25000">
+                <span class="hint">Every mile you ran this quarter</span>
+              </label>
+              <label>
+                Total gallons, all states
+                <input id="ifta-total-gal" type="number" inputmode="decimal" min="0" step="0.01" placeholder="3800">
+                <span class="hint">Diesel bought and put in the tank this quarter</span>
+              </label>
+              <div class="mpg-box" aria-live="polite"><span class="k">Fleet MPG</span><span class="v" id="ifta-mpg">&mdash;</span><span class="hint">Total miles &divide; total gallons</span></div>
+            </div>
+          </form>
+
+          <h2 class="sub-h">Miles &amp; Fuel by State</h2>
+          <p class="hint ifta-help">Add a row for each state or province you drove in. Enter the miles you drove there and the gallons of fuel you bought there (tax-paid gallons, from your receipts). The rate fills in on its own, and you can type over it.</p>
+          <div id="ifta-rows" class="ifta-rows"></div>
+          <div class="ifta-actions">
+            <button type="button" id="ifta-add" class="btn-add">+ Add a State</button>
+            <button type="button" id="ifta-example" class="btn-ghost">Try an Example</button>
+            <button type="button" id="ifta-clear" class="btn-ghost">Clear All</button>
+          </div>
+
+          <div id="ifta-results" class="ifta-results" hidden aria-live="polite">
+            <div class="results-cards">
+              <div class="result-card" id="ifta-net-card"><h2 id="ifta-net-label">Net tax</h2><div id="ifta-net" class="value"></div><div id="ifta-net-note" class="sub"></div></div>
+              <div class="result-card"><h2>Owed in some states</h2><div id="ifta-owed" class="value sm"></div><div id="ifta-owed-note" class="sub"></div></div>
+              <div class="result-card span"><h2>Totals</h2><div id="ifta-breakdown" class="sub"></div></div>
+            </div>
+          </div>
+          <div id="ifta-warn" class="ifta-warn" role="status" hidden></div>
+          <p id="ifta-error" class="error" role="alert"></p>
+
+          <div class="ifta-source">
+            <b>Rates source:</b> <span id="ifta-source"></span>
+            <p class="ifta-notes-h">Good to know</p>
+            <ul id="ifta-notes"></ul>
+          </div>
+          <p class="calc-note"><b>This is an estimate only.</b> It is not a tax return or tax advice. Rates change every quarter, so check the current <a href="https://www.iftach.org/taxmatrix4/Taxmatrix.php" target="_blank" rel="noopener">IFTA rate matrix</a> and your own mileage and fuel records before you file, and file through your base state or province. Canadian rates are the U.S. dollars per U.S. gallon figures IFTA publishes. You can type over any rate.</p>
+        </div>
+        <aside class="side deals" aria-label="Related pages"><a class="deal" href="load-profit.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Load<br>Profit</div><p class="line">Load Profit Calculator</p></div><div class="pic"><img src="img/ad-driver.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a><a class="deal" href="per-diem.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Per<br>Diem</div><p class="line">Per Diem Calculator</p></div><div class="pic"><img src="img/fuel-band.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a></aside>
+      </div>
+    </div>
+  </section>
+  <section class="sec"><div class="wrap">
+    <div class="cats-box">
+      <h2 class="sec-h">Shop by Category</h2>
+      <div class="cat-grid">
+        <a class="cat" href="hi-vis.html"><div class="pic"><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><span class="lb">Hi-Vis</span></a>
+        <a class="cat" href="cold-weather.html"><div class="pic"><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><span class="lb">Cold Weather</span></a>
+        <a class="cat" href="12v-appliances.html"><div class="pic"><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><span class="lb">12V Appliances</span></a>
+        <a class="cat" href="blankets-fans.html"><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><span class="lb">Blankets &amp; Fans</span></a>
+        <a class="cat" href="sunglasses.html"><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><span class="lb">Sunglasses</span></a>
+        <a class="cat" href="flatbed.html"><div class="pic"><img src="img/flatbed.jpg" alt="" loading="lazy"></div><span class="lb">Flatbed Securement</span></a>
+      </div>
+    </div>
+  </div></section>
+</main>
+<script>
+(function () {
+  "use strict";
+  /* {"jurisdictions":[{"c":"AL","n":"Alabama","g":"US"},{"c":"AB","n":"Alberta","g":"CA"},{"c":"AZ","n":"Arizona","g":"US"},{"c":"AR","n":"Arkansas","g":"US"},{"c":"BC","n":"British Columbia","g":"CA"},{"c":"CA","n":"California","g":"US"},{"c":"CO","n":"Colorado","g":"US"},{"c":"CT","n":"Connecticut","g":"US"},{"c":"DE","n":"Delaware","g":"US"},{"c":"FL","n":"Florida","g":"US"},{"c":"GA","n":"Georgia","g":"US"},{"c":"ID","n":"Idaho","g":"US"},{"c":"IL","n":"Illinois","g":"US"},{"c":"IN","n":"Indiana","g":"US"},{"c":"IA","n":"Iowa","g":"US"},{"c":"KS","n":"Kansas","g":"US"},{"c":"KY","n":"Kentucky","g":"US"},{"c":"LA","n":"Louisiana","g":"US"},{"c":"ME","n":"Maine","g":"US"},{"c":"MB","n":"Manitoba","g":"CA"},{"c":"MD","n":"Maryland","g":"US"},{"c":"MA","n":"Massachusetts","g":"US"},{"c":"MI","n":"Michigan","g":"US"},{"c":"MN","n":"Minnesota","g":"US"},{"c":"MS","n":"Mississippi","g":"US"},{"c":"MO","n":"Missouri","g":"US"},{"c":"MT","n":"Montana","g":"US"},{"c":"NE","n":"Nebraska","g":"US"},{"c":"NV","n":"Nevada","g":"US"},{"c":"NB","n":"New Brunswick","g":"CA"},{"c":"NH","n":"New Hampshire","g":"US"},{"c":"NJ","n":"New Jersey","g":"US"},{"c":"NM","n":"New Mexico","g":"US"},{"c":"NY","n":"New York","g":"US"},{"c":"NL","n":"Newfoundland and Labrador","g":"CA"},{"c":"NC","n":"North Carolina","g":"US"},{"c":"ND","n":"North Dakota","g":"US"},{"c":"NS","n":"Nova Scotia","g":"CA"},{"c":"OH","n":"Ohio","g":"US"},{"c":"OK","n":"Oklahoma","g":"US"},{"c":"ON","n":"Ontario","g":"CA"},{"c":"OR","n":"Oregon","g":"US"},{"c":"PA","n":"Pennsylvania","g":"US"},{"c":"PE","n":"Prince Edward Island","g":"CA"},{"c":"QC","n":"Quebec","g":"CA"},{"c":"RI","n":"Rhode Island","g":"US"},{"c":"SK","n":"Saskatchewan","g":"CA"},{"c":"SC","n":"South Carolina","g":"US"},{"c":"SD","n":"South Dakota","g":"US"},{"c":"TN","n":"Tennessee","g":"US"},{"c":"TX","n":"Texas","g":"US"},{"c":"UT","n":"Utah","g":"US"},{"c":"VT","n":"Vermont","g":"US"},{"c":"VA","n":"Virginia","g":"US"},{"c":"WA","n":"Washington","g":"US"},{"c":"WV","n":"West Virginia","g":"US"},{"c":"WI","n":"Wisconsin","g":"US"},{"c":"WY","n":"Wyoming","g":"US"},{"c":"DC","n":"District of Columbia","g":"OTHER"}],"quarters":{"4Q2026":{"label":"4th Quarter 2026","status":"Draft: IFTA says this matrix is not final until Dec 4, 2026","rates":{"AB":0.0,"BC":0.4049,"MB":0.3374,"NB":0.417,"NL":0.2564,"NS":0.4157,"ON":0.243,"PE":0.0,"QC":0.5452,"SK":0.4049,"AL":0.31,"AZ":0.26,"AR":0.285,"CA":0.979,"CO":0.335,"CT":0.499,"DE":0.22,"FL":0.4097,"GA":0.373,"ID":0.32,"IL":0.738,"IN":0.63,"IA":0.325,"KS":0.26,"KY":0.22,"LA":0.2,"ME":0.312,"MD":0.4745,"MA":0.24,"MI":0.524,"MN":0.326,"MS":0.24,"MO":0.295,"MT":0.2975,"NE":0.318,"NV":0.27,"NH":0.222,"NJ":0.561,"NM":0.21,"NY":0.3805,"NC":0.41,"ND":0.23,"OH":0.0001,"OK":0.19,"OR":null,"PA":0.741,"RI":0.4,"SC":0.28,"SD":0.28,"TN":0.27,"TX":0.2,"UT":0.379,"VT":0.31,"VA":0.336,"WA":0.595,"WV":0.357,"WI":0.329,"WY":0.24,"DC":null},"surcharge":{"KY":0.105,"VA":0.143},"notes":{"OH":"Ohio shows a rate holiday from 10/4/2026 to 1/2/2027. The rate below ($0.0001) is the one in effect for most of this quarter. For 10/1 to 10/3 the matrix rate was $0.4700, so split those miles and gallons into a second row if you need to.","NL":"Newfoundland and Labrador drops to $0 on 12/1/2026. The rate below is the 10/1 to 11/30 rate. For December, add a second row and set the rate to 0.","KY":"Kentucky has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","VA":"Virginia has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","IN":"Indiana has a surcharge line on the matrix, but the matrix lists no diesel surcharge rate on it. Check the matrix and type the surcharge in if you owe one.","DC":"The District of Columbia is not on the IFTA rate matrix, so no rate is filled in. Type one in if you have it."},"generalNotes":["<b>Surcharge states:</b> the matrix lists a surcharge line for Kentucky, Virginia and Indiana. For Kentucky and Virginia the surcharge is prefilled and added to the base rate. Indiana lists no diesel surcharge amount, so enter it yourself if it applies.","<b>Rate changes this quarter:</b> Ohio has a rate holiday from 10/4/2026 (prefilled at $0.0001) and Newfoundland and Labrador goes to $0 on 12/1/2026 (prefilled with its earlier rate). Alberta and Prince Edward Island show $0.00 this quarter.","Oregon and the District of Columbia have no diesel rate on the matrix, so those rates are left blank for you to enter.","Rates are U.S. dollars per U.S. gallon of diesel (special fuel). For Canadian provinces, this is IFTA's published U.S. dollar conversion.","The 4th quarter matrix was last updated 11/27/2026 and is not final until 12/4/2026. Choose 3rd Quarter 2026 for final rates."]},"3Q2026":{"label":"3rd Quarter 2026","status":"Final rates","rates":{"AB":0.3519,"BC":0.406,"MB":0.3383,"NB":0.4182,"NL":0.2572,"NS":0.4168,"ON":0.2436,"PE":0.383,"QC":0.5468,"SK":0.406,"AL":0.31,"AZ":0.26,"AR":0.285,"CA":0.979,"CO":0.335,"CT":0.499,"DE":0.22,"FL":0.4097,"GA":0.373,"ID":0.32,"IL":0.738,"IN":0.63,"IA":0.325,"KS":0.26,"KY":0.22,"LA":0.2,"ME":0.312,"MD":0.4745,"MA":0.24,"MI":0.524,"MN":0.326,"MS":0.24,"MO":0.295,"MT":0.2975,"NE":0.318,"NV":0.27,"NH":0.222,"NJ":0.561,"NM":0.21,"NY":0.3805,"NC":0.41,"ND":0.23,"OH":0.47,"OK":0.19,"OR":null,"PA":0.741,"RI":0.4,"SC":0.28,"SD":0.28,"TN":0.27,"TX":0.2,"UT":0.379,"VT":0.31,"VA":0.336,"WA":0.595,"WV":0.357,"WI":0.329,"WY":0.24,"DC":null},"surcharge":{"KY":0.105,"VA":0.143},"notes":{"KY":"Kentucky has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","VA":"Virginia has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","IN":"Indiana has a surcharge line on the matrix, but the matrix lists no diesel surcharge rate on it. Check the matrix and type the surcharge in if you owe one.","DC":"The District of Columbia is not on the IFTA rate matrix, so no rate is filled in. Type one in if you have it."},"generalNotes":["<b>Surcharge states:</b> the matrix lists a surcharge line for Kentucky, Virginia and Indiana. For Kentucky and Virginia the surcharge is prefilled and added to the base rate. Indiana lists no diesel surcharge amount, so enter it yourself if it applies.","Oregon and the District of Columbia have no diesel rate on the matrix, so those rates are left blank for you to enter.","Rates are U.S. dollars per U.S. gallon of diesel (special fuel). For Canadian provinces, this is IFTA's published U.S. dollar conversion."]}},"quarterOrder":["4Q2026","3Q2026"],"defaultQuarter":"4Q2026","surchargeStates":["IN","KY","VA"],"fetched":"Nov 28, 2026"} is filled in by tools/build.py from the IFTA matrix pages (see tools/ifta/). */
+  var DATA = {"jurisdictions":[{"c":"AL","n":"Alabama","g":"US"},{"c":"AB","n":"Alberta","g":"CA"},{"c":"AZ","n":"Arizona","g":"US"},{"c":"AR","n":"Arkansas","g":"US"},{"c":"BC","n":"British Columbia","g":"CA"},{"c":"CA","n":"California","g":"US"},{"c":"CO","n":"Colorado","g":"US"},{"c":"CT","n":"Connecticut","g":"US"},{"c":"DE","n":"Delaware","g":"US"},{"c":"FL","n":"Florida","g":"US"},{"c":"GA","n":"Georgia","g":"US"},{"c":"ID","n":"Idaho","g":"US"},{"c":"IL","n":"Illinois","g":"US"},{"c":"IN","n":"Indiana","g":"US"},{"c":"IA","n":"Iowa","g":"US"},{"c":"KS","n":"Kansas","g":"US"},{"c":"KY","n":"Kentucky","g":"US"},{"c":"LA","n":"Louisiana","g":"US"},{"c":"ME","n":"Maine","g":"US"},{"c":"MB","n":"Manitoba","g":"CA"},{"c":"MD","n":"Maryland","g":"US"},{"c":"MA","n":"Massachusetts","g":"US"},{"c":"MI","n":"Michigan","g":"US"},{"c":"MN","n":"Minnesota","g":"US"},{"c":"MS","n":"Mississippi","g":"US"},{"c":"MO","n":"Missouri","g":"US"},{"c":"MT","n":"Montana","g":"US"},{"c":"NE","n":"Nebraska","g":"US"},{"c":"NV","n":"Nevada","g":"US"},{"c":"NB","n":"New Brunswick","g":"CA"},{"c":"NH","n":"New Hampshire","g":"US"},{"c":"NJ","n":"New Jersey","g":"US"},{"c":"NM","n":"New Mexico","g":"US"},{"c":"NY","n":"New York","g":"US"},{"c":"NL","n":"Newfoundland and Labrador","g":"CA"},{"c":"NC","n":"North Carolina","g":"US"},{"c":"ND","n":"North Dakota","g":"US"},{"c":"NS","n":"Nova Scotia","g":"CA"},{"c":"OH","n":"Ohio","g":"US"},{"c":"OK","n":"Oklahoma","g":"US"},{"c":"ON","n":"Ontario","g":"CA"},{"c":"OR","n":"Oregon","g":"US"},{"c":"PA","n":"Pennsylvania","g":"US"},{"c":"PE","n":"Prince Edward Island","g":"CA"},{"c":"QC","n":"Quebec","g":"CA"},{"c":"RI","n":"Rhode Island","g":"US"},{"c":"SK","n":"Saskatchewan","g":"CA"},{"c":"SC","n":"South Carolina","g":"US"},{"c":"SD","n":"South Dakota","g":"US"},{"c":"TN","n":"Tennessee","g":"US"},{"c":"TX","n":"Texas","g":"US"},{"c":"UT","n":"Utah","g":"US"},{"c":"VT","n":"Vermont","g":"US"},{"c":"VA","n":"Virginia","g":"US"},{"c":"WA","n":"Washington","g":"US"},{"c":"WV","n":"West Virginia","g":"US"},{"c":"WI","n":"Wisconsin","g":"US"},{"c":"WY","n":"Wyoming","g":"US"},{"c":"DC","n":"District of Columbia","g":"OTHER"}],"quarters":{"4Q2026":{"label":"4th Quarter 2026","status":"Draft: IFTA says this matrix is not final until Dec 4, 2026","rates":{"AB":0.0,"BC":0.4049,"MB":0.3374,"NB":0.417,"NL":0.2564,"NS":0.4157,"ON":0.243,"PE":0.0,"QC":0.5452,"SK":0.4049,"AL":0.31,"AZ":0.26,"AR":0.285,"CA":0.979,"CO":0.335,"CT":0.499,"DE":0.22,"FL":0.4097,"GA":0.373,"ID":0.32,"IL":0.738,"IN":0.63,"IA":0.325,"KS":0.26,"KY":0.22,"LA":0.2,"ME":0.312,"MD":0.4745,"MA":0.24,"MI":0.524,"MN":0.326,"MS":0.24,"MO":0.295,"MT":0.2975,"NE":0.318,"NV":0.27,"NH":0.222,"NJ":0.561,"NM":0.21,"NY":0.3805,"NC":0.41,"ND":0.23,"OH":0.0001,"OK":0.19,"OR":null,"PA":0.741,"RI":0.4,"SC":0.28,"SD":0.28,"TN":0.27,"TX":0.2,"UT":0.379,"VT":0.31,"VA":0.336,"WA":0.595,"WV":0.357,"WI":0.329,"WY":0.24,"DC":null},"surcharge":{"KY":0.105,"VA":0.143},"notes":{"OH":"Ohio shows a rate holiday from 10/4/2026 to 1/2/2027. The rate below ($0.0001) is the one in effect for most of this quarter. For 10/1 to 10/3 the matrix rate was $0.4700, so split those miles and gallons into a second row if you need to.","NL":"Newfoundland and Labrador drops to $0 on 12/1/2026. The rate below is the 10/1 to 11/30 rate. For December, add a second row and set the rate to 0.","KY":"Kentucky has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","VA":"Virginia has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","IN":"Indiana has a surcharge line on the matrix, but the matrix lists no diesel surcharge rate on it. Check the matrix and type the surcharge in if you owe one.","DC":"The District of Columbia is not on the IFTA rate matrix, so no rate is filled in. Type one in if you have it."},"generalNotes":["<b>Surcharge states:</b> the matrix lists a surcharge line for Kentucky, Virginia and Indiana. For Kentucky and Virginia the surcharge is prefilled and added to the base rate. Indiana lists no diesel surcharge amount, so enter it yourself if it applies.","<b>Rate changes this quarter:</b> Ohio has a rate holiday from 10/4/2026 (prefilled at $0.0001) and Newfoundland and Labrador goes to $0 on 12/1/2026 (prefilled with its earlier rate). Alberta and Prince Edward Island show $0.00 this quarter.","Oregon and the District of Columbia have no diesel rate on the matrix, so those rates are left blank for you to enter.","Rates are U.S. dollars per U.S. gallon of diesel (special fuel). For Canadian provinces, this is IFTA's published U.S. dollar conversion.","The 4th quarter matrix was last updated 11/27/2026 and is not final until 12/4/2026. Choose 3rd Quarter 2026 for final rates."]},"3Q2026":{"label":"3rd Quarter 2026","status":"Final rates","rates":{"AB":0.3519,"BC":0.406,"MB":0.3383,"NB":0.4182,"NL":0.2572,"NS":0.4168,"ON":0.2436,"PE":0.383,"QC":0.5468,"SK":0.406,"AL":0.31,"AZ":0.26,"AR":0.285,"CA":0.979,"CO":0.335,"CT":0.499,"DE":0.22,"FL":0.4097,"GA":0.373,"ID":0.32,"IL":0.738,"IN":0.63,"IA":0.325,"KS":0.26,"KY":0.22,"LA":0.2,"ME":0.312,"MD":0.4745,"MA":0.24,"MI":0.524,"MN":0.326,"MS":0.24,"MO":0.295,"MT":0.2975,"NE":0.318,"NV":0.27,"NH":0.222,"NJ":0.561,"NM":0.21,"NY":0.3805,"NC":0.41,"ND":0.23,"OH":0.47,"OK":0.19,"OR":null,"PA":0.741,"RI":0.4,"SC":0.28,"SD":0.28,"TN":0.27,"TX":0.2,"UT":0.379,"VT":0.31,"VA":0.336,"WA":0.595,"WV":0.357,"WI":0.329,"WY":0.24,"DC":null},"surcharge":{"KY":0.105,"VA":0.143},"notes":{"KY":"Kentucky has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","VA":"Virginia has a surcharge on the matrix, shown in the Surcharge box and added to the base rate.","IN":"Indiana has a surcharge line on the matrix, but the matrix lists no diesel surcharge rate on it. Check the matrix and type the surcharge in if you owe one.","DC":"The District of Columbia is not on the IFTA rate matrix, so no rate is filled in. Type one in if you have it."},"generalNotes":["<b>Surcharge states:</b> the matrix lists a surcharge line for Kentucky, Virginia and Indiana. For Kentucky and Virginia the surcharge is prefilled and added to the base rate. Indiana lists no diesel surcharge amount, so enter it yourself if it applies.","Oregon and the District of Columbia have no diesel rate on the matrix, so those rates are left blank for you to enter.","Rates are U.S. dollars per U.S. gallon of diesel (special fuel). For Canadian provinces, this is IFTA's published U.S. dollar conversion."]}},"quarterOrder":["4Q2026","3Q2026"],"defaultQuarter":"4Q2026","surchargeStates":["IN","KY","VA"],"fetched":"Nov 28, 2026"};
+  var JUR = DATA.jurisdictions;   // [{c:'AL', n:'Alabama', g:'US'|'CA'|'OTHER'}]
+  var Q = DATA.quarters;          // {'4Q2026': {label, status, rates:{AL:0.31,...}, surcharge:{KY:0.105}, notes:{OH:'...'}}}
+  var SURCH_STATES = DATA.surchargeStates; // jurisdictions the matrix lists a surcharge line for
+
+  var qSel = document.getElementById("ifta-quarter");
+  var rowsEl = document.getElementById("ifta-rows");
+  var totMiles = document.getElementById("ifta-total-miles");
+  var totGal = document.getElementById("ifta-total-gal");
+  var rowId = 0;
+
+  function num(v) {
+    if (v === null || v === undefined) return null;
+    var s = String(v).trim();
+    if (s === "") return null;
+    var n = Number(s);
+    return Number.isFinite(n) ? n : NaN;
+  }
+  function fmt(n, d) { return n.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function money(n) { return (n < 0 ? "-$" : "$") + fmt(Math.abs(n), 2); }
+  function round2(n) { return Math.round((n + Number.EPSILON) * 100) / 100; }
+
+  /* ---- the math (also exposed for testing) ---- */
+  function calcIfta(totalMiles, totalGallons, rows) {
+    if (!(totalMiles > 0) || !(totalGallons > 0)) throw new Error("Enter total miles and total gallons for the quarter (both above zero).");
+    var mpg = totalMiles / totalGallons;
+    var out = { mpg: mpg, rows: [], miles: 0, paid: 0, taxable: 0, net: 0, tax: 0, missingRates: 0 };
+    rows.forEach(function (r) {
+      var miles = r.miles > 0 ? r.miles : 0;
+      var paid = r.paid > 0 ? r.paid : 0;
+      var taxable = miles / mpg;
+      var net = taxable - paid;
+      var hasRate = r.rate !== null && r.rate !== undefined && Number.isFinite(r.rate);
+      var rate = hasRate ? r.rate : null;
+      var sur = (r.surcharge !== null && r.surcharge !== undefined && Number.isFinite(r.surcharge)) ? r.surcharge : 0;
+      var tax = hasRate ? round2(net * (rate + sur)) : null;
+      out.rows.push({ taxable: taxable, net: net, tax: tax, rate: rate, surcharge: sur });
+      out.miles += miles; out.paid += paid; out.taxable += taxable; out.net += net;
+      if (hasRate) out.tax += tax; else if (miles > 0 || paid > 0) out.missingRates++;
+    });
+    out.tax = round2(out.tax);
+    return out;
+  }
+  window.calcIfta = calcIfta;
+
+  /* ---- UI ---- */
+  function currentQ() { return Q[qSel.value]; }
+
+  function jurOptions() {
+    var groups = { US: "U.S. states", OTHER: "Other", CA: "Canadian provinces" };
+    var html = '<option value="">Choose a state…</option>';
+    ["US", "OTHER", "CA"].forEach(function (g) {
+      html += '<optgroup label="' + groups[g] + '">';
+      JUR.filter(function (j) { return j.g === g; }).forEach(function (j) {
+        html += '<option value="' + j.c + '">' + j.n + " (" + j.c + ")</option>";
+      });
+      html += "</optgroup>";
+    });
+    return html;
+  }
+
+  function addRow(pre) {
+    pre = pre || {};
+    var id = ++rowId;
+    var el = document.createElement("div");
+    el.className = "ifta-row";
+    el.dataset.id = id;
+    el.innerHTML =
+      '<div class="rhead"><label class="jl">State or province<select class="r-jur" aria-label="State or province">' + jurOptions() + '</select></label>' +
+      '<button type="button" class="r-del" aria-label="Remove this state">&times;</button></div>' +
+      '<div class="rgrid">' +
+      '<label>Miles there<input class="r-miles" type="number" inputmode="decimal" min="0" step="1" placeholder="0"></label>' +
+      '<label>Gallons bought<input class="r-paid" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></label>' +
+      '<label>Rate $/gal<input class="r-rate" type="number" inputmode="decimal" min="0" step="0.0001" placeholder="enter rate"></label>' +
+      '<label class="r-sur-wrap" hidden>Surcharge $/gal<input class="r-sur" type="number" inputmode="decimal" min="0" step="0.0001" placeholder="0"></label>' +
+      '</div>' +
+      '<div class="rnote" hidden></div>' +
+      '<div class="rout"><span><i>Taxable gal</i><b class="o-taxable">&mdash;</b></span><span><i>Net gal</i><b class="o-net">&mdash;</b></span><span class="due"><i class="o-label">Tax</i><b class="o-tax">&mdash;</b></span></div>';
+    rowsEl.appendChild(el);
+    if (pre.code) { el.querySelector(".r-jur").value = pre.code; applyJur(el, true); }
+    if (pre.miles != null) el.querySelector(".r-miles").value = pre.miles;
+    if (pre.paid != null) el.querySelector(".r-paid").value = pre.paid;
+    return el;
+  }
+
+  function applyJur(el, force) {
+    var code = el.querySelector(".r-jur").value;
+    var q = currentQ();
+    var rateEl = el.querySelector(".r-rate");
+    var surEl = el.querySelector(".r-sur");
+    var surWrap = el.querySelector(".r-sur-wrap");
+    var note = el.querySelector(".rnote");
+    var hasSurLine = SURCH_STATES.indexOf(code) >= 0;
+    surWrap.hidden = !hasSurLine;
+    if (force || rateEl.dataset.edited !== "1") {
+      var r = code ? q.rates[code] : null;
+      rateEl.value = (r === null || r === undefined) ? "" : String(r);
+      rateEl.dataset.edited = "";
+    }
+    if (force || surEl.dataset.edited !== "1") {
+      var s = code ? q.surcharge[code] : null;
+      surEl.value = (s === null || s === undefined) ? "" : String(s);
+      surEl.dataset.edited = "";
+    }
+    var n = code && q.notes[code];
+    if (!n && code && (q.rates[code] === null || q.rates[code] === undefined)) n = "No diesel rate is listed for this one on the IFTA matrix, so type the rate in yourself.";
+    note.hidden = !n;
+    note.textContent = n || "";
+  }
+
+  function readRows() {
+    return [].slice.call(rowsEl.querySelectorAll(".ifta-row")).map(function (el) {
+      return {
+        el: el,
+        code: el.querySelector(".r-jur").value,
+        miles: num(el.querySelector(".r-miles").value),
+        paid: num(el.querySelector(".r-paid").value),
+        rate: num(el.querySelector(".r-rate").value),
+        surcharge: num(el.querySelector(".r-sur").value)
+      };
+    });
+  }
+
+  function render() {
+    var errorEl = document.getElementById("ifta-error");
+    var warnEl = document.getElementById("ifta-warn");
+    var results = document.getElementById("ifta-results");
+    errorEl.textContent = ""; warnEl.hidden = true; warnEl.innerHTML = "";
+    var tm = num(totMiles.value), tg = num(totGal.value);
+    var mpgEl = document.getElementById("ifta-mpg");
+    var rows = readRows();
+    var okTotals = tm > 0 && tg > 0;
+    mpgEl.textContent = okTotals ? fmt(tm / tg, 2) + " MPG" : "\u2014";
+    rows.forEach(function (r) {
+      var el = r.el;
+      el.querySelector(".o-taxable").textContent = "\u2014";
+      el.querySelector(".o-net").textContent = "\u2014";
+      el.querySelector(".o-tax").textContent = "\u2014";
+      el.querySelector(".o-label").textContent = "Tax";
+      el.classList.remove("is-credit", "is-due");
+    });
+    if (!okTotals || rows.length === 0) { results.hidden = true; return; }
+    var bad = rows.some(function (r) { return Number.isNaN(r.miles) || Number.isNaN(r.paid) || Number.isNaN(r.rate) || Number.isNaN(r.surcharge); });
+    if (bad) { results.hidden = true; errorEl.textContent = "One of the numbers isn't valid. Check the miles, gallons and rates."; return; }
+    var out;
+    try { out = calcIfta(tm, tg, rows.map(function (r) { return { miles: r.miles, paid: r.paid, rate: r.rate, surcharge: r.surcharge }; })); }
+    catch (e) { results.hidden = true; errorEl.textContent = e.message; return; }
+
+    out.rows.forEach(function (o, i) {
+      var el = rows[i].el;
+      el.querySelector(".o-taxable").textContent = fmt(o.taxable, 2);
+      el.querySelector(".o-net").textContent = fmt(o.net, 2);
+      if (o.tax === null) { el.querySelector(".o-tax").textContent = "Need rate"; }
+      else {
+        el.querySelector(".o-label").textContent = o.tax < 0 ? "Credit" : "Tax due";
+        el.querySelector(".o-tax").textContent = money(Math.abs(o.tax));
+        el.classList.add(o.tax < 0 ? "is-credit" : "is-due");
+      }
+    });
+
+    results.hidden = false;
+    var card = document.getElementById("ifta-net-card");
+    var label = document.getElementById("ifta-net-label");
+    var val = document.getElementById("ifta-net");
+    var note = document.getElementById("ifta-net-note");
+    card.classList.toggle("refund", out.tax < 0);
+    if (out.tax < 0) { label.textContent = "Estimated refund / credit"; note.textContent = "You paid more tax at the pump than you owe."; }
+    else if (out.tax > 0) { label.textContent = "Estimated net tax due"; note.textContent = "Taxes owed after your pump-tax credits."; }
+    else { label.textContent = "Estimated net tax"; note.textContent = "Even: nothing due and nothing back."; }
+    val.textContent = money(Math.abs(out.tax));
+    var owed = 0, credit = 0;
+    out.rows.forEach(function (o) { if (o.tax !== null) { if (o.tax > 0) owed += o.tax; else credit += -o.tax; } });
+    document.getElementById("ifta-owed").textContent = money(round2(owed));
+    document.getElementById("ifta-owed-note").textContent = "Credits from other states: " + money(round2(credit));
+    document.getElementById("ifta-breakdown").innerHTML =
+      "Fleet MPG: " + fmt(out.mpg, 2) + "<br>" +
+      "State miles entered: " + fmt(out.miles, 0) + " of " + fmt(tm, 0) + " total<br>" +
+      "Taxable gallons: " + fmt(out.taxable, 2) + " · Tax-paid gallons: " + fmt(out.paid, 2);
+
+    var warns = [];
+    if (Math.abs(out.miles - tm) > 0.5) warns.push("Your state miles add up to " + fmt(out.miles, 0) + ", but your total miles are " + fmt(tm, 0) + (out.miles < tm ? ". Add the missing states for a correct answer." : ". Check your numbers."));
+    var totalPaidAll = out.paid;
+    if (totalPaidAll > tg + 0.005) warns.push("Gallons bought by state (" + fmt(totalPaidAll, 2) + ") are more than your total gallons (" + fmt(tg, 2) + ").");
+    if (out.missingRates > 0) warns.push(out.missingRates + " row" + (out.missingRates > 1 ? "s have" : " has") + " no tax rate yet, so " + (out.missingRates > 1 ? "they aren't" : "it isn't") + " counted in the total. Type the rate in.");
+    var seen = {}, dup = false;
+    rows.forEach(function (r) { if (r.code) { if (seen[r.code]) dup = true; seen[r.code] = 1; } });
+    if (dup) warns.push("You've listed the same state more than once. That works, but you can combine them into one row.");
+    var nosel = rows.some(function (r) { return !r.code && (r.miles > 0 || r.paid > 0); });
+    if (nosel) warns.push("A row has miles or gallons but no state chosen.");
+    if (warns.length) { warnEl.hidden = false; warnEl.innerHTML = "<ul>" + warns.map(function (w) { return "<li>" + w + "</li>"; }).join("") + "</ul>"; }
+  }
+
+  function renderQuarterInfo() {
+    var q = currentQ();
+    document.getElementById("ifta-qhint").textContent = q.status;
+    var src = document.getElementById("ifta-source");
+    src.innerHTML = "IFTA, Inc. Fuel Tax Rate Matrix, <b>" + q.label + "</b> (diesel / special fuel). Status: " + q.status + ". Fetched " + DATA.fetched + ' from <a href="https://www.iftach.org/taxmatrix4/Taxmatrix.php?QY=' + qSel.value + '" target="_blank" rel="noopener">iftach.org</a>.';
+    var notes = q.generalNotes.slice();
+    var ul = document.getElementById("ifta-notes");
+    ul.innerHTML = notes.map(function (n) { return "<li>" + n + "</li>"; }).join("");
+  }
+
+  function onQuarterChange() {
+    renderQuarterInfo();
+    [].slice.call(rowsEl.querySelectorAll(".ifta-row")).forEach(function (el) { applyJur(el, false); });
+    render();
+  }
+
+  function setExample() {
+    rowsEl.innerHTML = "";
+    totMiles.value = "25000"; totGal.value = "3750";
+    [["TX", 9000, 1450], ["OK", 3500, 500], ["MO", 3000, 400], ["IL", 2500, 300], ["KY", 2000, 250], ["OH", 2500, 300], ["PA", 2500, 550]]
+      .forEach(function (x) { addRow({ code: x[0], miles: x[1], paid: x[2] }); });
+    render();
+  }
+
+  rowsEl.addEventListener("change", function (e) {
+    var row = e.target.closest(".ifta-row");
+    if (row && e.target.classList.contains("r-jur")) { applyJur(row, true); render(); }
+  });
+  rowsEl.addEventListener("input", function (e) {
+    var t = e.target;
+    if (t.classList.contains("r-rate") || t.classList.contains("r-sur")) t.dataset.edited = "1";
+    render();
+  });
+  rowsEl.addEventListener("click", function (e) {
+    var b = e.target.closest(".r-del");
+    if (!b) return;
+    b.closest(".ifta-row").remove();
+    render();
+  });
+  document.getElementById("ifta-add").addEventListener("click", function () { var r = addRow(); r.querySelector(".r-jur").focus(); render(); });
+  document.getElementById("ifta-example").addEventListener("click", setExample);
+  document.getElementById("ifta-clear").addEventListener("click", function () { rowsEl.innerHTML = ""; totMiles.value = ""; totGal.value = ""; addRow(); render(); });
+  document.getElementById("ifta-form").addEventListener("input", render);
+  qSel.addEventListener("change", onQuarterChange);
+
+  qSel.innerHTML = DATA.quarterOrder.map(function (k) { return '<option value="' + k + '">' + Q[k].label + "</option>"; }).join("");
+  qSel.value = DATA.defaultQuarter;
+  renderQuarterInfo();
+  addRow();
+  if (new URLSearchParams(location.search).get("example") === "1") setExample();
+  render();
+})();
+</script>
+
+  <section class="help" aria-label="Helpful links">
+    <div class="wrap">
+      <h2>Helpful Links</h2>
+      <div class="help-ico">
+        <a href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg>Fuel Calculator</a>
+        <a href="ifta.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>IFTA Calculator</a>
+        <a href="load-profit.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Load Profit</a>
+        <a href="per-diem.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>Per Diem</a>
+        <a href="flatbed.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 9h20v6H2z" opacity=".35"/><rect x="8" y="6" width="8" height="12" rx="2"/></svg>Flatbed Gear</a>
+        <a href="https://x.com/truckinrightnow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6l-4.7-6.1L5.9 22H3l7-8L2.6 2h6.1l4.2 5.6zm-1 18h1.6L7.8 3.9H6.1z"/></svg>Follow on X</a>
+        <a href="about.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg>About Us</a>
+      </div>
+      <div class="cols">
+        <div><h3>Shop</h3><ul><li><a href="hi-vis.html">Hi-Vis</a></li><li><a href="work-jackets-gloves.html">Jackets &amp; Gloves</a></li><li><a href="fitted-workwear.html">Fitted Workwear</a></li><li><a href="cold-weather.html">Cold Weather</a></li><li><a href="sunglasses.html">Sunglasses</a></li><li><a href="work-boots.html">Work Boots</a></li></ul></div>
+        <div><h3>Cab Comfort</h3><ul><li><a href="12v-appliances.html">12V Appliances</a></li><li><a href="blankets-fans.html">Blankets &amp; Fans</a></li><li><a href="bug-screens.html">Window Screens</a></li><li><a href="flatbed.html">Flatbed Securement</a></li><li><a href="safety-gear.html">Safety Gear</a></li></ul></div>
+        <div><h3>Tools</h3><ul><li><a href="fuel.html">Fuel Cost Calculator</a></li><li><a href="ifta.html">IFTA Calculator</a></li><li><a href="load-profit.html">Load Profit Calculator</a></li><li><a href="cost-per-mile.html">Cost Per Mile</a></li><li><a href="hos.html">HOS Planner</a></li><li><a href="per-diem.html">Per Diem Calculator</a></li><li><a href="deductions.html">1099 Deductions</a></li></ul></div>
+        <div><h3>About &amp; Policies</h3><ul><li><a href="about.html">About Trucking Right Now</a></li><li><a href="disclosure.html">Affiliate Disclosure</a></li><li><a href="picks.html">How We Pick Gear</a></li><li><a href="credits.html">Photo Credits</a></li></ul></div>
+      </div>
+      <div class="tagline">Built for Drivers on the Road<br><span class="mini">Trucking Right Now</span></div>
+    </div>
+  </section>
+  <footer class="bottom">
+    <div class="wrap grid">
+      <div><b>Trucking Right Now</b><p>truckingrightnow.com</p><p><a href="index.html">Back to Home</a></p></div>
+      <div><b>&copy; 2026 Trucking Right Now</b>
+        <p>Some links on this site may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you. <a href="disclosure.html">Read the disclosure.</a></p>
+        <p id="credits">Photos via Pexels: Laszlo Magyar (hero), Tom Jackson (red truck), Kateryna Babaieva, cottonbro studio, Kindel Media, Shojol Islam, Ferhat Kocakaya, Thirdman, Nishant Aneja, Ryutaro Tsukata, Impact Dog Crates, Антон Жук, JACK REDGATE, Mikael Blomkvist. Northgate Cargo Control product photos courtesy of Northgate Cargo Control. <a href="credits.html">Full credits</a></p>
+        <p>Tools give estimates for planning. They are not legal, tax or compliance advice.</p></div>
+    </div>
+  </footer>
+  <script>(function(){var b=document.getElementById('menu-btn'),d=document.getElementById('drawer');b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});var n=document.querySelector('.car-next');if(n){n.addEventListener('click',function(){var t=document.querySelector('.track');t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})})}})();</script>
+
+</body>
+</html>

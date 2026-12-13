@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#CC1F16">
+  <meta name="description" content="Add up your fixed and running costs to find your cost per mile and your break-even rate.">
+  <title>Cost Per Mile Calculator — Trucking Right Now</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,700;0,800;0,900;1,900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="strip"><a href="about.html">Built for Drivers on the Road <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></a></div>
+  <header class="hdr">
+    <div class="wrap hdr-row">
+      <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer" id="menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="brand" href="index.html" aria-label="Trucking Right Now home"><span class="wm">Trucking Right Now</span><span class="bar" aria-hidden="true"></span></a>
+      <nav class="nav-ico" aria-label="Main">
+        <a class="ilink red" href="index.html#shop"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span class="lbl">Shop</span></a>
+        <a class="ilink red" href="tools.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span class="lbl">Tools</span></a>
+        <a class="ilink red" href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg><span class="lbl">Fuel Calc</span></a>
+        <a class="ilink red" href="ifta.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span class="lbl">IFTA Calc</span></a>
+      </nav>
+      <form class="search" role="search" action="search.html" method="get">
+        <label class="sr" for="q">Search the site</label>
+        <input id="q" name="q" type="search" placeholder="Search gear and tools" autocomplete="off">
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      </form>
+      <div class="acct">
+        <a class="ilink" href="about.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg><span class="lbl">About</span></a>
+        <a class="ilink" href="https://x.com/truckinrightnow" target="_blank" rel="noopener" aria-label="Follow on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6l-4.7-6.1L5.9 22H3l7-8L2.6 2h6.1l4.2 5.6zm-1 18h1.6L7.8 3.9H6.1z"/></svg><span class="lbl">Follow</span></a>
+      </div>
+    </div>
+    <div class="subnav"><div class="wrap"><nav aria-label="Categories">
+      <a class="hot" href="tools.html">Free Tools</a>
+      <a href="fuel.html">Fuel Calculator</a>
+      <a href="ifta.html">IFTA Calculator</a>
+      <a href="hi-vis.html">Hi-Vis</a>
+      <a href="work-jackets-gloves.html">Jackets &amp; Gloves</a>
+      <a href="fitted-workwear.html">Fitted Workwear</a>
+      <a href="cold-weather.html">Cold Weather</a>
+      <a href="12v-appliances.html">12V Appliances</a>
+      <a href="blankets-fans.html">Blankets &amp; Fans</a>
+      <a href="bug-screens.html">Window Screens</a>
+      <a href="sunglasses.html">Sunglasses</a>
+      <a href="flatbed.html">Flatbed Securement</a>
+    </nav></div></div>
+    <div class="drawer" id="drawer"><nav class="wrap" aria-label="Menu">
+      <a href="index.html">Home</a><a href="index.html#shop">Shop by Category</a><a href="tools.html">Free Tools</a><a href="fuel.html">Fuel Calculator</a><a href="ifta.html">IFTA Calculator</a><a href="flatbed.html">Flatbed Securement</a><a href="about.html">About</a>
+    </nav></div>
+  </header>
+
+<main id="main"><section class="blast"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">◂ Home</a><span class="sep">/</span><a href="tools.html">Free Tools</a><span class="sep">/</span><span>Cost Per Mile Calculator</span></nav><div class="hero-top"><div class="left"><h1>Cost Per <span class="tag">Mile</span></h1><ul class="ylist"><li>Fixed and running costs</li><li>Your break-even rate</li><li>Rate needed for your profit</li></ul></div><div class="hero-pic"><img src="img/ad-tablet.jpg" alt="Worker in a hi-vis vest checking a tablet" style="object-position:50% 50%" fetchpriority="high"><span class="badge">Free Tool · No Sign-Up</span></div></div></div></section><section class="sec"><div class="wrap"><div class="calc-wrap"><div class="card"><h2>Your Costs</h2><form id="f" class="calc-form" novalidate onsubmit="return false;"><div class="grid">
+<fieldset class="full"><legend>Fixed costs per month</legend>
+<label>Truck payment or lease ($)<input id="f1" type="number" inputmode="decimal" min="0" step="1" placeholder="1800"><span class="hint">Per month</span></label>
+<label>Insurance ($)<input id="f2" type="number" inputmode="decimal" min="0" step="1" placeholder="1200"><span class="hint">Per month</span></label>
+<label>Permits, plates and fees ($)<input id="f3" type="number" inputmode="decimal" min="0" step="1" placeholder="250"><span class="hint">Monthly share of yearly costs such as IRP, UCR, HVUT and IFTA fees</span></label>
+<label>ELD, phone and software ($)<input id="f4" type="number" inputmode="decimal" min="0" step="1" placeholder="150"><span class="hint">Per month</span></label>
+<label>Parking, accounting and other ($)<input id="f5" type="number" inputmode="decimal" min="0" step="1" placeholder="200"><span class="hint">Per month</span></label>
+</fieldset>
+<fieldset class="full"><legend>Running costs per mile</legend>
+<label>Fuel price ($ per gallon)<input id="fp" type="number" inputmode="decimal" min="0" step="0.001" placeholder="3.90"><span class="hint">Your average</span></label>
+<label>Miles per gallon<input id="mpg" type="number" inputmode="decimal" min="0.1" step="0.1" placeholder="6.8"><span class="hint">Your average</span></label>
+<label>Maintenance and repairs ($ per mile)<input id="r1" type="number" inputmode="decimal" min="0" step="0.001" placeholder="0.15"><span class="hint">Your average or budget</span></label>
+<label>Tires ($ per mile)<input id="r2" type="number" inputmode="decimal" min="0" step="0.001" placeholder="0.04"><span class="hint">Your average or budget</span></label>
+<label>Tolls, DEF and other ($ per mile)<input id="r3" type="number" inputmode="decimal" min="0" step="0.001" placeholder="0.06"><span class="hint">Your average</span></label>
+<label>Driver or owner pay ($ per mile)<input id="r4" type="number" inputmode="decimal" min="0" step="0.001" placeholder="0"><span class="hint">Optional. Include it if you pay yourself or a driver by the mile</span></label>
+</fieldset>
+<label>Miles per month<input id="miles" type="number" inputmode="decimal" min="0" step="1" placeholder="9000"><span class="hint">Total miles you expect to run</span></label>
+<label>Target profit per mile ($)<input id="target" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0.40"><span class="hint">Optional</span></label>
+<div class="actions full"><button type="reset">Clear</button></div></div></form><div id="res" hidden class="results-cards" aria-live="polite">
+<div class="result-card"><h2>Cost per mile</h2><div class="value" id="cpm"></div><div class="sub">Your break-even rate per mile</div></div>
+<div class="result-card"><h2>Rate you need</h2><div class="value" id="need"></div><div class="sub" id="need-note"></div></div>
+<div class="result-card span"><h2>Breakdown</h2><ul class="res-list" id="bk"></ul></div></div><p id="err" class="error" role="alert"></p><p class="calc-note">Estimate only. Enter your real numbers from settlements, receipts and statements. Cost per mile here is per mile driven. If your revenue is paid per loaded mile, divide by loaded miles too.</p></div><script>var $=function(i){return document.getElementById(i)};
+function num(i){var r=$(i).value.trim();if(r==='')return null;var n=Number(r);return isFinite(n)?n:NaN}
+function money(n,d){d=d==null?2:d;return n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:d,maximumFractionDigits:d})}
+function fmt(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function hm(h){var m=Math.round(h*60);var s=m<0?'-':'';m=Math.abs(m);return s+Math.floor(m/60)+' h '+('0'+(m%60)).slice(-2)+' m'}
+function clock(min){min=((Math.round(min)%1440)+1440)%1440;var h=Math.floor(min/60),m=min%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+('0'+m).slice(-2)+' '+ap}
+window.costPerMile=function(o){var fixed=o.fixed.reduce(function(a,b){return a+b},0);var fuelPm=o.fp/o.mpg;var running=fuelPm+o.run;var fixedPm=fixed/o.miles;var total=fixedPm+running;var r={fixedMonthly:fixed,fixedPm:fixedPm,fuelPm:fuelPm,runningPm:running,cpm:total,monthlyCost:total*o.miles};if(o.target!=null&&o.target>0){r.need=total+o.target}return r};
+(function(){var ids=['f1','f2','f3','f4','f5','fp','mpg','r1','r2','r3','r4','miles','target'];var res=$('res');
+function run(){$('err').textContent='';var fp=num('fp'),mpg=num('mpg'),mi=num('miles');if(fp==null||mpg==null||mi==null){res.hidden=true;return}if(!(mpg>0)||!(mi>0)||!(fp>=0)){res.hidden=true;$('err').textContent='Enter a fuel price, an MPG above zero and monthly miles above zero.';return}
+var o={fixed:['f1','f2','f3','f4','f5'].map(function(i){return num(i)||0}),fp:fp,mpg:mpg,run:['r1','r2','r3','r4'].reduce(function(a,i){return a+(num(i)||0)},0),miles:mi,target:num('target')};var r=window.costPerMile(o);res.hidden=false;
+$('cpm').textContent=money(r.cpm,3);if(r.need!==undefined){$('need').textContent=money(r.need,3);$('need-note').textContent='Cost per mile plus your '+money(o.target,2)+' target'}else{$('need').textContent=money(r.cpm,3);$('need-note').textContent='Add a target profit to see more'}
+var bk=[['Fixed costs per month',money(r.fixedMonthly,2)],['Fixed cost per mile',money(r.fixedPm,3)],['Fuel per mile',money(r.fuelPm,3)],['Other running cost per mile',money(r.runningPm-r.fuelPm,3)],['Total cost per month at '+fmt(mi,0)+' miles',money(r.monthlyCost,2)]];
+$('bk').innerHTML=bk.map(function(x){return '<li><span>'+x[0]+'</span><b>'+x[1]+'</b></li>'}).join('')}
+ids.forEach(function(i){$(i).addEventListener('input',run)});$('f').addEventListener('reset',function(){setTimeout(function(){res.hidden=true;$('err').textContent=''},0)});run()})();</script><aside class="side deals" aria-label="Related pages"><a class="deal" href="load-profit.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Load<br>Profit</div><p class="line">Load Profit Calculator</p></div><div class="pic"><img src="img/ad-driver.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a><a class="deal" href="fuel.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Fuel<br>Cost</div><p class="line">Fuel Cost Per Mile</p></div><div class="pic"><img src="img/fuel-band.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a><a class="deal" href="deductions.html"><div class="top"><span class="chip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Free Tool</span><div class="big">Tax<br>Time</div><p class="line">1099 Deductions Checklist</p></div><div class="pic"><img src="img/ad-tablet.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><div class="foot">Open the Tool <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 0l6 5-6 5z" fill="currentColor"/></svg></div></a></aside></div></div></section><section class="sec"><div class="wrap"><div class="cats-box"><h2 class="sec-h">Shop by Category<small>Every aisle, built around the cab, the yard and the load.</small></h2><div class="cat-grid"><a class="cat" href="hi-vis.html"><div class="pic"><img src="img/hi-vis.jpg" alt="" loading="lazy"></div><span class="lb">Hi-Vis</span></a><a class="cat" href="work-jackets-gloves.html"><div class="pic"><img src="img/mens-workwear.jpg" alt="" loading="lazy"></div><span class="lb">Jackets &amp; Gloves</span></a><a class="cat" href="fitted-workwear.html"><div class="pic"><img src="img/womens-workwear.jpg" alt="" loading="lazy"></div><span class="lb">Fitted Workwear</span></a><a class="cat" href="cold-weather.html"><div class="pic"><img src="img/cold-weather.jpg" alt="" loading="lazy"></div><span class="lb">Cold Weather</span></a><a class="cat" href="12v-appliances.html"><div class="pic"><img src="img/12v-appliances.jpg" alt="" loading="lazy"></div><span class="lb">12V Appliances</span></a><a class="cat" href="blankets-fans.html"><div class="pic"><img src="img/blankets-fans.jpg" alt="" loading="lazy"></div><span class="lb">Blankets &amp; Fans</span></a><a class="cat" href="bug-screens.html"><div class="pic"><img src="img/bug-screens.jpg" alt="" loading="lazy"></div><span class="lb">Window Screens</span></a><a class="cat" href="sunglasses.html"><div class="pic"><img src="img/sunglasses.jpg" alt="" loading="lazy"></div><span class="lb">Sunglasses</span></a><a class="cat" href="flatbed.html"><div class="pic"><img src="img/flatbed.jpg" alt="" loading="lazy"></div><span class="lb">Flatbed Securement</span></a><a class="cat" href="work-boots.html"><div class="pic"><img src="img/ad-boots.jpg" alt="" loading="lazy"></div><span class="lb">Work Boots</span></a><a class="cat" href="safety-gear.html"><div class="pic"><img src="img/ad-tablet.jpg" alt="" loading="lazy"></div><span class="lb">Safety Gear</span></a><a class="cat" href="fuel.html"><span class="new">Free</span><div class="pic"><img src="img/fuel-band.jpg" alt="" loading="lazy"></div><span class="lb">Fuel Calculator</span></a></div></div></div></section></main>
+  <section class="help" aria-label="Helpful links">
+    <div class="wrap">
+      <h2>Helpful Links</h2>
+      <div class="help-ico">
+        <a href="fuel.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h10a1 1 0 0 1 1 1v16h1v-6.5a1 1 0 0 0-1-1h-.2V10h.2a3 3 0 0 1 3 3v4.5a1.5 1.5 0 0 0 3 0V8.4l-3-3 1.4-1.4 3.6 3.6V17.5a3.5 3.5 0 0 1-7 0V13a1 1 0 0 0-1-1V20h1v2H2v-2h1V4a1 1 0 0 1 1-1zm2 2v6h7V5z"/></svg>Fuel Calculator</a>
+        <a href="ifta.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>IFTA Calculator</a>
+        <a href="load-profit.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 12.6V4a1 1 0 0 1 1-1h8.6a1 1 0 0 1 .7.3l7.4 7.4a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0L3.3 13.3a1 1 0 0 1-.3-.7z"/><circle cx="7.5" cy="7.5" r="1.6" fill="#fff"/></svg>Load Profit</a>
+        <a href="per-diem.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h12a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 18 22H6a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 6 2zm1 2.5v4h10v-4zM7.5 11a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM7.5 15.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm4.5 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>Per Diem</a>
+        <a href="flatbed.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 9h20v6H2z" opacity=".35"/><rect x="8" y="6" width="8" height="12" rx="2"/></svg>Flatbed Gear</a>
+        <a href="https://x.com/truckinrightnow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6l-4.7-6.1L5.9 22H3l7-8L2.6 2h6.1l4.2 5.6zm-1 18h1.6L7.8 3.9H6.1z"/></svg>Follow on X</a>
+        <a href="about.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1 8v8h2v-8zm0-4v2h2V6z"/></svg>About Us</a>
+      </div>
+      <div class="cols">
+        <div><h3>Shop</h3><ul><li><a href="hi-vis.html">Hi-Vis</a></li><li><a href="work-jackets-gloves.html">Jackets &amp; Gloves</a></li><li><a href="fitted-workwear.html">Fitted Workwear</a></li><li><a href="cold-weather.html">Cold Weather</a></li><li><a href="sunglasses.html">Sunglasses</a></li><li><a href="work-boots.html">Work Boots</a></li></ul></div>
+        <div><h3>Cab Comfort</h3><ul><li><a href="12v-appliances.html">12V Appliances</a></li><li><a href="blankets-fans.html">Blankets &amp; Fans</a></li><li><a href="bug-screens.html">Window Screens</a></li><li><a href="flatbed.html">Flatbed Securement</a></li><li><a href="safety-gear.html">Safety Gear</a></li></ul></div>
+        <div><h3>Tools</h3><ul><li><a href="fuel.html">Fuel Cost Calculator</a></li><li><a href="ifta.html">IFTA Calculator</a></li><li><a href="load-profit.html">Load Profit Calculator</a></li><li><a href="cost-per-mile.html">Cost Per Mile</a></li><li><a href="hos.html">HOS Planner</a></li><li><a href="per-diem.html">Per Diem Calculator</a></li><li><a href="deductions.html">1099 Deductions</a></li></ul></div>
+        <div><h3>About &amp; Policies</h3><ul><li><a href="about.html">About Trucking Right Now</a></li><li><a href="disclosure.html">Affiliate Disclosure</a></li><li><a href="picks.html">How We Pick Gear</a></li><li><a href="credits.html">Photo Credits</a></li></ul></div>
+      </div>
+      <div class="tagline">Built for Drivers on the Road<br><span class="mini">Trucking Right Now</span></div>
+    </div>
+  </section>
+  <footer class="bottom">
+    <div class="wrap grid">
+      <div><b>Trucking Right Now</b><p>truckingrightnow.com</p><p><a href="index.html">Back to Home</a></p></div>
+      <div><b>&copy; 2026 Trucking Right Now</b>
+        <p>Some links on this site may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you. <a href="disclosure.html">Read the disclosure.</a></p>
+        <p id="credits">Photos via Pexels: Laszlo Magyar (hero), Tom Jackson (red truck), Kateryna Babaieva, cottonbro studio, Kindel Media, Shojol Islam, Ferhat Kocakaya, Thirdman, Nishant Aneja, Ryutaro Tsukata, Impact Dog Crates, Антон Жук, JACK REDGATE, Mikael Blomkvist. Northgate Cargo Control product photos courtesy of Northgate Cargo Control. <a href="credits.html">Full credits</a></p>
+        <p>Tools give estimates for planning. They are not legal, tax or compliance advice.</p></div>
+    </div>
+  </footer>
+  <script>(function(){var b=document.getElementById('menu-btn'),d=document.getElementById('drawer');b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});var n=document.querySelector('.car-next');if(n){n.addEventListener('click',function(){var t=document.querySelector('.track');t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})})}})();</script>
+
+</body>
+</html>

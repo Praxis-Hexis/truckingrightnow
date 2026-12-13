@@ -15,3 +15,5 @@
 | img/ad-driver.jpg | Антон Жук (Anton Zhuk) | https://www.pexels.com/photo/9325278/ |
 | img/ad-boots.jpg | JACK REDGATE | https://www.pexels.com/photo/2929286/ |
 | img/ad-tablet.jpg | Mikael Blomkvist | https://www.pexels.com/photo/8960944/ |
+| img/northgate-ergo-lash-strap.jpg | Northgate Cargo Control (product photo, northgatecargo.com) | https://northgatecargo.com/products/2-x-15-ergo-lash-wire-hook-ratchet-strap-assembly |
+| img/northgate-flat-hook-strap.jpg | Northgate Cargo Control (product photo, northgatecargo.com) | https://northgatecargo.com/products/2-x-30-flat-hook-ratchet-strap-assembly |
